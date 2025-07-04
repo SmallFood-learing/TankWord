@@ -1,0 +1,2337 @@
+Using pre-set license
+Built from '2022.3/china_unity/release~1' branch; Version is '2022.3.53f1c1 (f16e16b78e06) revision 15822358'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 10  (10.0.19044) 64bit Professional' Language: 'zh' Physical Memory: 65276 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\2022.3.53f1c1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker4
+-projectPath
+C:/Users/FQOffice/Desktop/learing/GetAPK2
+-logFile
+Logs/AssetImportWorker4.log
+-srvPort
+53516
+Successfully changed project path to: C:/Users/FQOffice/Desktop/learing/GetAPK2
+C:/Users/FQOffice/Desktop/learing/GetAPK2
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [59804]  Target information:
+
+Player connection [59804]  * "[IP] 10.12.2.108 [Port] 0 [Flags] 2 [Guid] 1165922995 [EditorId] 1165922995 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-TNKQJIT) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [59804]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 1165922995 [EditorId] 1165922995 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-TNKQJIT) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [59804] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [59804] Host joined alternative multi-casting on [225.0.0.222:34997]...
+[PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+Refreshing native plugins compatible for Editor in 33.66 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2022.3.53f1c1 (f16e16b78e06)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2022.3.53f1c1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/FQOffice/Desktop/learing/GetAPK2/Assets
+GfxDevice: creating device client; threaded=0; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 2060 (ID=0x1f03)
+    Vendor:   NVIDIA
+    VRAM:     12075 MB
+    Driver:   31.0.15.3623
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2022.3.53f1c1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2022.3.53f1c1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/2022.3.53f1c1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56352
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.53f1c1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.53f1c1/Editor/Data/PlaybackEngines/iOSSupport/UnityEditor.iOS.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.53f1c1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.025248 seconds.
+- Loaded All Assemblies, in  0.478 seconds
+Native extension for WindowsStandalone target not found
+[usbmuxd] Start listen thread
+[usbmuxd] Listen thread started
+Native extension for iOS target not found
+Native extension for Android target not found
+CommandWithNoStdoutInvokationFailure: Unable to start ADB server. Please make sure the Android SDK is installed and is properly configured in the Editor. See the Console for more details.
+  at UnityEditor.Android.Command.RunWithShellExecute (System.String command, System.String args, System.String workingdir, System.String errorMsg) [0x00060] in <def7b0924964426989df84fe9ce97b4d>:0 
+  at UnityEditor.Android.ADB.StartServer () [0x00013] in <def7b0924964426989df84fe9ce97b4d>:0 
+  at UnityEditor.Android.ADB.Run (System.String[] command, UnityEditor.Android.Command+WaitingForProcessToExit waitingForProcessToExit, System.String errorMsg) [0x0000b] in <def7b0924964426989df84fe9ce97b4d>:0 
+  at UnityEditor.Android.AndroidDeploymentTargetsExtension.GetKnownTargets (UnityEditor.DeploymentTargets.IDeploymentTargetsMainThreadContext context, UnityEditor.ProgressHandler progressHandler) [0x002ae] in <def7b0924964426989df84fe9ce97b4d>:0 
+  at UnityEditor.Android.TargetScanWorker.ScanSync () [0x00049] in <def7b0924964426989df84fe9ce97b4d>:0 
+  at UnityEditor.Android.TargetExtension.OnUsbDevicesChanged (UnityEditor.Hardware.UsbDevice[] usbDevices) [0x00087] in <def7b0924964426989df84fe9ce97b4d>:0 
+  at UnityEditor.Android.TargetExtension.OnLoad () [0x000b4] in <def7b0924964426989df84fe9ce97b4d>:0 
+  at UnityEditor.Modules.ModuleManager.InitializePlatformSupportModules () [0x0009d] in <80bea25354d94dc4aa1a171e9f8849d6>:0 
+
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  5.437 seconds
+Domain Reload Profiling: 5909ms
+	BeginReloadAssembly (141ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (39ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (95ms)
+	LoadAllAssembliesAndSetupDomain (185ms)
+		LoadAssemblies (136ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (181ms)
+			TypeCache.Refresh (178ms)
+				TypeCache.ScanAssembly (160ms)
+			ScanForSourceGeneratedMonoScriptInfo (1ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (5438ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (5373ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (5092ms)
+			SetLoadedEditorAssemblies (8ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (5ms)
+			ProcessInitializeOnLoadAttributes (195ms)
+			ProcessInitializeOnLoadMethodAttributes (73ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  1.031 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Package Manager log level set to [2]
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.873 seconds
+Domain Reload Profiling: 1894ms
+	BeginReloadAssembly (186ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (7ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (32ms)
+	RebuildCommonClasses (36ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (60ms)
+	LoadAllAssembliesAndSetupDomain (727ms)
+		LoadAssemblies (563ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (270ms)
+			TypeCache.Refresh (237ms)
+				TypeCache.ScanAssembly (211ms)
+			ScanForSourceGeneratedMonoScriptInfo (24ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (873ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (701ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (45ms)
+			SetLoadedEditorAssemblies (7ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (134ms)
+			ProcessInitializeOnLoadAttributes (468ms)
+			ProcessInitializeOnLoadMethodAttributes (32ms)
+			AfterProcessingInitializeOnLoad (15ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (9ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.05 seconds
+Refreshing native plugins compatible for Editor in 5.13 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3989 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (57.0 KB). Loaded Objects now: 4456.
+Memory consumption went from 143.1 MB to 143.0 MB.
+Total: 2.766300 ms (FindLiveObjects: 0.303700 ms CreateObjectMapping: 0.103600 ms MarkObjects: 2.267400 ms  DeleteObjects: 0.089700 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/TestProject.cs: 7b3c73c886648413fb66104ff881c645 -> a2d910abe8ba4df7ddb37cd7ec6b4d5f
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/AotCreateTool.cs: 3c1cf5372e699b01f39ec7af9a46db20 -> 7380e4306a830ac6fddd94eabb0b1a73
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/TestUseSharpZipLib.cs: cb827a5890859e53fed16516422d1794 -> 923bc16e219a19b1ccd141c4e9db6357
+  custom:scripting/monoscript/fileName/FolderMover.cs: ab84d53d5dcc58a539aeb3417f6ade71 -> cf7d68782ef2527c84ad569cd282439b
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/DLCYooInitialization.cs: de717696e565b7b42ca5b98510c08492 -> 0a6556d1c0fe8d0a6cb63c43fd578d24
+  custom:scripting/monoscript/fileName/TestBundleEncryption.cs: d797ad86b3b19c87f4d480f96ea012be -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/RecordPackageVersion.cs: d09b1a903b4a9cc932d50c1b6624b383 -> ffa38a3928cf87cb821bba532f740dc6
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AndroidMemoryInfo.cs: d14de150acddbe4b9177e0c447ae07cd -> 2f3dba50c0703fda58943b0f57a31b3c
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/PlayerSetting.cs: e583fe08c91fd4c8123e10e7c7ce7714 -> 37f711884c1a90bd2a093cc587035008
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/YooInitialization.cs: 3dfefa8c6ae754e9d7348b7fe785de59 -> 22cefae4076e62983e77f15f19140778
+========================================================================
+Received Import Request.
+  Time since last request: 3563371.953784 seconds.
+  path: Assets/Scripts/Language
+  artifactKey: Guid(f3eb3a66bd3f8004dad9a91794858b1e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/Language using Guid(f3eb3a66bd3f8004dad9a91794858b1e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: '6dc4ad24a5d6ac5f57c25f6b12814219') in 0.003652 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 24.610532 seconds.
+  path: Assets/Scripts/Language/TextInitialize.cs
+  artifactKey: Guid(69cbc29c96ae5504686a77ba3ae4b301) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/Language/TextInitialize.cs using Guid(69cbc29c96ae5504686a77ba3ae4b301) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: 'a5508e7dcdab358a2b23fc99da790059') in 0.001109 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.925 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.639 seconds
+Domain Reload Profiling: 2552ms
+	BeginReloadAssembly (237ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (62ms)
+	RebuildCommonClasses (36ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (50ms)
+	LoadAllAssembliesAndSetupDomain (578ms)
+		LoadAssemblies (664ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (39ms)
+			TypeCache.Refresh (18ms)
+				TypeCache.ScanAssembly (1ms)
+			ScanForSourceGeneratedMonoScriptInfo (9ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (1639ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (718ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (55ms)
+			SetLoadedEditorAssemblies (8ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (139ms)
+			ProcessInitializeOnLoadAttributes (467ms)
+			ProcessInitializeOnLoadMethodAttributes (33ms)
+			AfterProcessingInitializeOnLoad (17ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (11ms)
+Refreshing native plugins compatible for Editor in 11.21 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3982 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 18 unused Assets / (30.5 KB). Loaded Objects now: 4460.
+Memory consumption went from 140.9 MB to 140.9 MB.
+Total: 3.224800 ms (FindLiveObjects: 0.374300 ms CreateObjectMapping: 0.121900 ms MarkObjects: 2.680800 ms  DeleteObjects: 0.046900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/TestProject.cs: 7b3c73c886648413fb66104ff881c645 -> a2d910abe8ba4df7ddb37cd7ec6b4d5f
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/TextInitialize.cs: bf3d840f6e02378aa97e82c740e002d5 -> 
+  custom:scripting/monoscript/fileName/AotCreateTool.cs: 3c1cf5372e699b01f39ec7af9a46db20 -> 7380e4306a830ac6fddd94eabb0b1a73
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/TestUseSharpZipLib.cs: cb827a5890859e53fed16516422d1794 -> 923bc16e219a19b1ccd141c4e9db6357
+  custom:scripting/monoscript/fileName/FolderMover.cs: ab84d53d5dcc58a539aeb3417f6ade71 -> cf7d68782ef2527c84ad569cd282439b
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/DLCYooInitialization.cs: de717696e565b7b42ca5b98510c08492 -> 0a6556d1c0fe8d0a6cb63c43fd578d24
+  custom:scripting/monoscript/fileName/TestBundleEncryption.cs: d797ad86b3b19c87f4d480f96ea012be -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/RecordPackageVersion.cs: d09b1a903b4a9cc932d50c1b6624b383 -> ffa38a3928cf87cb821bba532f740dc6
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/precompiled-assembly-types:HotScript: 22bfa6d1b6f48c6c02386cf9b689a8f5 -> 3e752bd773de3974c70a6771a1d3daaa
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AndroidMemoryInfo.cs: d14de150acddbe4b9177e0c447ae07cd -> 2f3dba50c0703fda58943b0f57a31b3c
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/PlayerSetting.cs: e583fe08c91fd4c8123e10e7c7ce7714 -> 37f711884c1a90bd2a093cc587035008
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/YooInitialization.cs: 3dfefa8c6ae754e9d7348b7fe785de59 -> 22cefae4076e62983e77f15f19140778
+========================================================================
+Received Import Request.
+  Time since last request: 1100.965189 seconds.
+  path: Assets/Scripts/Language/LanguageSetting.cs
+  artifactKey: Guid(54c187fdc04001e4e9ad47b120b23a5f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/Language/LanguageSetting.cs using Guid(54c187fdc04001e4e9ad47b120b23a5f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: '4719f5a414e857231c1570aa82b659dd') in 0.002354 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.827 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.543 seconds
+Domain Reload Profiling: 2359ms
+	BeginReloadAssembly (196ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (45ms)
+	RebuildCommonClasses (35ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (49ms)
+	LoadAllAssembliesAndSetupDomain (523ms)
+		LoadAssemblies (590ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (38ms)
+			TypeCache.Refresh (19ms)
+				TypeCache.ScanAssembly (1ms)
+			ScanForSourceGeneratedMonoScriptInfo (8ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (1544ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (724ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (53ms)
+			SetLoadedEditorAssemblies (8ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (145ms)
+			ProcessInitializeOnLoadAttributes (468ms)
+			ProcessInitializeOnLoadMethodAttributes (34ms)
+			AfterProcessingInitializeOnLoad (17ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (11ms)
+Refreshing native plugins compatible for Editor in 10.01 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3983 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 18 unused Assets / (30.6 KB). Loaded Objects now: 4464.
+Memory consumption went from 140.9 MB to 140.9 MB.
+Total: 3.815700 ms (FindLiveObjects: 0.528900 ms CreateObjectMapping: 0.116800 ms MarkObjects: 3.047700 ms  DeleteObjects: 0.120600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/TestProject.cs: 7b3c73c886648413fb66104ff881c645 -> a2d910abe8ba4df7ddb37cd7ec6b4d5f
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/TextInitialize.cs: bf3d840f6e02378aa97e82c740e002d5 -> 
+  custom:scripting/monoscript/fileName/AotCreateTool.cs: 3c1cf5372e699b01f39ec7af9a46db20 -> 7380e4306a830ac6fddd94eabb0b1a73
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/TestUseSharpZipLib.cs: cb827a5890859e53fed16516422d1794 -> 923bc16e219a19b1ccd141c4e9db6357
+  custom:scripting/monoscript/fileName/FolderMover.cs: ab84d53d5dcc58a539aeb3417f6ade71 -> cf7d68782ef2527c84ad569cd282439b
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/DLCYooInitialization.cs: de717696e565b7b42ca5b98510c08492 -> 0a6556d1c0fe8d0a6cb63c43fd578d24
+  custom:scripting/monoscript/fileName/TestBundleEncryption.cs: d797ad86b3b19c87f4d480f96ea012be -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/RecordPackageVersion.cs: d09b1a903b4a9cc932d50c1b6624b383 -> ffa38a3928cf87cb821bba532f740dc6
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/precompiled-assembly-types:HotScript: 9c28a5e5aad27ca1573be14de3213c6e -> 3e752bd773de3974c70a6771a1d3daaa
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/LanguageSetting.cs: 3d3a64725e8d2a468e3fb8637b76a41e -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AndroidMemoryInfo.cs: d14de150acddbe4b9177e0c447ae07cd -> 2f3dba50c0703fda58943b0f57a31b3c
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/PlayerSetting.cs: e583fe08c91fd4c8123e10e7c7ce7714 -> 37f711884c1a90bd2a093cc587035008
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/YooInitialization.cs: 3dfefa8c6ae754e9d7348b7fe785de59 -> 22cefae4076e62983e77f15f19140778
+========================================================================
+Received Import Request.
+  Time since last request: 8.058357 seconds.
+  path: Assets/Scripts/Language/LanguageSetting.cs
+  artifactKey: Guid(54c187fdc04001e4e9ad47b120b23a5f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/Language/LanguageSetting.cs using Guid(54c187fdc04001e4e9ad47b120b23a5f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: 'b793f798ef2599f21cc9289a3d4f7f75') in 0.002818 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.803 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.621 seconds
+Domain Reload Profiling: 2414ms
+	BeginReloadAssembly (220ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (57ms)
+	RebuildCommonClasses (40ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (50ms)
+	LoadAllAssembliesAndSetupDomain (470ms)
+		LoadAssemblies (546ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (36ms)
+			TypeCache.Refresh (17ms)
+				TypeCache.ScanAssembly (1ms)
+			ScanForSourceGeneratedMonoScriptInfo (8ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (1621ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (723ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (55ms)
+			SetLoadedEditorAssemblies (7ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (138ms)
+			ProcessInitializeOnLoadAttributes (470ms)
+			ProcessInitializeOnLoadMethodAttributes (36ms)
+			AfterProcessingInitializeOnLoad (16ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (10ms)
+Refreshing native plugins compatible for Editor in 10.68 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3983 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 18 unused Assets / (30.6 KB). Loaded Objects now: 4467.
+Memory consumption went from 140.9 MB to 140.9 MB.
+Total: 3.637300 ms (FindLiveObjects: 0.476800 ms CreateObjectMapping: 0.120900 ms MarkObjects: 2.973900 ms  DeleteObjects: 0.063700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/TestProject.cs: 7b3c73c886648413fb66104ff881c645 -> a2d910abe8ba4df7ddb37cd7ec6b4d5f
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/TextInitialize.cs: bf3d840f6e02378aa97e82c740e002d5 -> 
+  custom:scripting/monoscript/fileName/AotCreateTool.cs: 3c1cf5372e699b01f39ec7af9a46db20 -> 7380e4306a830ac6fddd94eabb0b1a73
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/TestUseSharpZipLib.cs: cb827a5890859e53fed16516422d1794 -> 923bc16e219a19b1ccd141c4e9db6357
+  custom:scripting/monoscript/fileName/FolderMover.cs: ab84d53d5dcc58a539aeb3417f6ade71 -> cf7d68782ef2527c84ad569cd282439b
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/DLCYooInitialization.cs: de717696e565b7b42ca5b98510c08492 -> 0a6556d1c0fe8d0a6cb63c43fd578d24
+  custom:scripting/monoscript/fileName/TestBundleEncryption.cs: d797ad86b3b19c87f4d480f96ea012be -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/RecordPackageVersion.cs: d09b1a903b4a9cc932d50c1b6624b383 -> ffa38a3928cf87cb821bba532f740dc6
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/precompiled-assembly-types:HotScript: 763fff2e973936daf6740baca04624f6 -> 3e752bd773de3974c70a6771a1d3daaa
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/LanguageSetting.cs: 3d3a64725e8d2a468e3fb8637b76a41e -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AndroidMemoryInfo.cs: d14de150acddbe4b9177e0c447ae07cd -> 2f3dba50c0703fda58943b0f57a31b3c
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/PlayerSetting.cs: e583fe08c91fd4c8123e10e7c7ce7714 -> 37f711884c1a90bd2a093cc587035008
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/YooInitialization.cs: 3dfefa8c6ae754e9d7348b7fe785de59 -> 22cefae4076e62983e77f15f19140778
+========================================================================
+Received Import Request.
+  Time since last request: 1705.192129 seconds.
+  path: Assets/YooAssetScripts/RecordPackageVersion.cs
+  artifactKey: Guid(3e40459db3c37f84a9be25967ed1001b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/YooAssetScripts/RecordPackageVersion.cs using Guid(3e40459db3c37f84a9be25967ed1001b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: 'd54e92aa434a2b03a209da51f7cfa332') in 0.003256 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 6.620672 seconds.
+  path: Assets/YooAssetScripts/YooInitialization.cs
+  artifactKey: Guid(2c27995bb4ab49d4bb03d9e6476bdea0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/YooAssetScripts/YooInitialization.cs using Guid(2c27995bb4ab49d4bb03d9e6476bdea0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: '3fb146082ea20b54d79c773db2a52b3f') in 0.001048 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 1214.251331 seconds.
+  path: Assets/YooAssetScripts/RecordPackageVersion.cs
+  artifactKey: Guid(3e40459db3c37f84a9be25967ed1001b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/YooAssetScripts/RecordPackageVersion.cs using Guid(3e40459db3c37f84a9be25967ed1001b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: '74474fa1694bda02df0d10f581e74231') in 0.000763 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 204.302403 seconds.
+  path: Assets/YooAssetScripts/RecordPackageVersion.cs
+  artifactKey: Guid(3e40459db3c37f84a9be25967ed1001b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/YooAssetScripts/RecordPackageVersion.cs using Guid(3e40459db3c37f84a9be25967ed1001b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: 'cfb7ade4c8582e9c9acdf01e57a02558') in 0.000849 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 212.108066 seconds.
+  path: Assets/YooAssetScripts/RecordPackageVersion.cs
+  artifactKey: Guid(3e40459db3c37f84a9be25967ed1001b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/YooAssetScripts/RecordPackageVersion.cs using Guid(3e40459db3c37f84a9be25967ed1001b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: 'b76ddeb87cccd08a5167bd1d12681d82') in 0.000812 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 1116.438844 seconds.
+  path: Assets/YooAssetScripts/RecordPackageVersion.cs
+  artifactKey: Guid(3e40459db3c37f84a9be25967ed1001b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/YooAssetScripts/RecordPackageVersion.cs using Guid(3e40459db3c37f84a9be25967ed1001b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: 'dfba454a13e1e6fc1fd05e9fac6142e1') in 0.000688 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 1545.358010 seconds.
+  path: Assets/YooAssetScripts/RecordPackageVersion.cs
+  artifactKey: Guid(3e40459db3c37f84a9be25967ed1001b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/YooAssetScripts/RecordPackageVersion.cs using Guid(3e40459db3c37f84a9be25967ed1001b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: '65aabd9dce01b39e983a731315ba421f') in 0.000805 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 1277.939312 seconds.
+  path: Assets/YooAssetScripts/RecordPackageVersion.cs
+  artifactKey: Guid(3e40459db3c37f84a9be25967ed1001b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/YooAssetScripts/RecordPackageVersion.cs using Guid(3e40459db3c37f84a9be25967ed1001b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: '7fbb0b8b24ee7b70fd289df95f24e380') in 0.000685 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 872.012864 seconds.
+  path: Assets/YooAssetScripts/RecordPackageVersion.cs
+  artifactKey: Guid(3e40459db3c37f84a9be25967ed1001b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/YooAssetScripts/RecordPackageVersion.cs using Guid(3e40459db3c37f84a9be25967ed1001b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: '2b1c36a4a1cc0abcbe53e35d13c3e7ee') in 0.000830 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.847 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.654 seconds
+Domain Reload Profiling: 2490ms
+	BeginReloadAssembly (231ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (57ms)
+	RebuildCommonClasses (39ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (51ms)
+	LoadAllAssembliesAndSetupDomain (501ms)
+		LoadAssemblies (585ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (38ms)
+			TypeCache.Refresh (18ms)
+				TypeCache.ScanAssembly (1ms)
+			ScanForSourceGeneratedMonoScriptInfo (9ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (1654ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (747ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (50ms)
+			SetLoadedEditorAssemblies (9ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (145ms)
+			ProcessInitializeOnLoadAttributes (488ms)
+			ProcessInitializeOnLoadMethodAttributes (35ms)
+			AfterProcessingInitializeOnLoad (19ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (12ms)
+Refreshing native plugins compatible for Editor in 11.13 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3983 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 18 unused Assets / (30.6 KB). Loaded Objects now: 4470.
+Memory consumption went from 140.9 MB to 140.9 MB.
+Total: 4.411800 ms (FindLiveObjects: 0.551500 ms CreateObjectMapping: 0.134700 ms MarkObjects: 3.611500 ms  DeleteObjects: 0.112500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/TestProject.cs: 7b3c73c886648413fb66104ff881c645 -> a2d910abe8ba4df7ddb37cd7ec6b4d5f
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/TextInitialize.cs: bf3d840f6e02378aa97e82c740e002d5 -> 
+  custom:scripting/monoscript/fileName/AotCreateTool.cs: 3c1cf5372e699b01f39ec7af9a46db20 -> 7380e4306a830ac6fddd94eabb0b1a73
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/TestUseSharpZipLib.cs: cb827a5890859e53fed16516422d1794 -> 923bc16e219a19b1ccd141c4e9db6357
+  custom:scripting/monoscript/fileName/FolderMover.cs: ab84d53d5dcc58a539aeb3417f6ade71 -> cf7d68782ef2527c84ad569cd282439b
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/DLCYooInitialization.cs: de717696e565b7b42ca5b98510c08492 -> 0a6556d1c0fe8d0a6cb63c43fd578d24
+  custom:scripting/monoscript/fileName/TestBundleEncryption.cs: d797ad86b3b19c87f4d480f96ea012be -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/RecordPackageVersion.cs: d09b1a903b4a9cc932d50c1b6624b383 -> ffa38a3928cf87cb821bba532f740dc6
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/precompiled-assembly-types:HotScript: 763fff2e973936daf6740baca04624f6 -> 3e752bd773de3974c70a6771a1d3daaa
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/LanguageSetting.cs: 3d3a64725e8d2a468e3fb8637b76a41e -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AndroidMemoryInfo.cs: d14de150acddbe4b9177e0c447ae07cd -> 2f3dba50c0703fda58943b0f57a31b3c
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/PlayerSetting.cs: e583fe08c91fd4c8123e10e7c7ce7714 -> 37f711884c1a90bd2a093cc587035008
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/YooInitialization.cs: 3dfefa8c6ae754e9d7348b7fe785de59 -> 22cefae4076e62983e77f15f19140778
+========================================================================
+Received Import Request.
+  Time since last request: 59138.319707 seconds.
+  path: Assets/Scripts/Language/TextInitialize.cs
+  artifactKey: Guid(69cbc29c96ae5504686a77ba3ae4b301) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/Language/TextInitialize.cs using Guid(69cbc29c96ae5504686a77ba3ae4b301) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: '135cb2be2fcad854fbc78de9f31e9603') in 0.003838 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 12.270881 seconds.
+  path: Assets/Scripts/Language/TextInitialize.cs
+  artifactKey: Guid(69cbc29c96ae5504686a77ba3ae4b301) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/Language/TextInitialize.cs using Guid(69cbc29c96ae5504686a77ba3ae4b301) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: '09fc386ffc1131d9cb559c5942f4b591') in 0.000846 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.864 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.723 seconds
+Domain Reload Profiling: 2576ms
+	BeginReloadAssembly (223ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (7ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (55ms)
+	RebuildCommonClasses (40ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (51ms)
+	LoadAllAssembliesAndSetupDomain (527ms)
+		LoadAssemblies (604ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (41ms)
+			TypeCache.Refresh (22ms)
+				TypeCache.ScanAssembly (1ms)
+			ScanForSourceGeneratedMonoScriptInfo (9ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (1724ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (780ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (58ms)
+			SetLoadedEditorAssemblies (7ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (146ms)
+			ProcessInitializeOnLoadAttributes (509ms)
+			ProcessInitializeOnLoadMethodAttributes (39ms)
+			AfterProcessingInitializeOnLoad (20ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (12ms)
+Refreshing native plugins compatible for Editor in 9.85 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3983 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 18 unused Assets / (30.6 KB). Loaded Objects now: 4473.
+Memory consumption went from 140.9 MB to 140.9 MB.
+Total: 4.273700 ms (FindLiveObjects: 0.615200 ms CreateObjectMapping: 0.187700 ms MarkObjects: 3.408300 ms  DeleteObjects: 0.060600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/TestProject.cs: 7b3c73c886648413fb66104ff881c645 -> a2d910abe8ba4df7ddb37cd7ec6b4d5f
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/TextInitialize.cs: bf3d840f6e02378aa97e82c740e002d5 -> 
+  custom:scripting/monoscript/fileName/AotCreateTool.cs: 3c1cf5372e699b01f39ec7af9a46db20 -> 7380e4306a830ac6fddd94eabb0b1a73
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/TestUseSharpZipLib.cs: cb827a5890859e53fed16516422d1794 -> 923bc16e219a19b1ccd141c4e9db6357
+  custom:scripting/monoscript/fileName/FolderMover.cs: ab84d53d5dcc58a539aeb3417f6ade71 -> cf7d68782ef2527c84ad569cd282439b
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/DLCYooInitialization.cs: de717696e565b7b42ca5b98510c08492 -> 0a6556d1c0fe8d0a6cb63c43fd578d24
+  custom:scripting/monoscript/fileName/TestBundleEncryption.cs: d797ad86b3b19c87f4d480f96ea012be -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/RecordPackageVersion.cs: d09b1a903b4a9cc932d50c1b6624b383 -> ffa38a3928cf87cb821bba532f740dc6
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/precompiled-assembly-types:HotScript: 763fff2e973936daf6740baca04624f6 -> 3e752bd773de3974c70a6771a1d3daaa
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/LanguageSetting.cs: 3d3a64725e8d2a468e3fb8637b76a41e -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AndroidMemoryInfo.cs: d14de150acddbe4b9177e0c447ae07cd -> 2f3dba50c0703fda58943b0f57a31b3c
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/PlayerSetting.cs: e583fe08c91fd4c8123e10e7c7ce7714 -> 37f711884c1a90bd2a093cc587035008
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/YooInitialization.cs: 3dfefa8c6ae754e9d7348b7fe785de59 -> 22cefae4076e62983e77f15f19140778
+========================================================================
+Received Import Request.
+  Time since last request: 12712.984971 seconds.
+  path: ProjectSettings/TagManager.asset
+  artifactKey: Guid(00000000000000003000000000000000) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing ProjectSettings/TagManager.asset using Guid(00000000000000003000000000000000) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: 'a2ed4f3eafcc2bc862c440eaeb831565') in 0.014608 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.917 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.683 seconds
+Domain Reload Profiling: 2588ms
+	BeginReloadAssembly (222ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (7ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (57ms)
+	RebuildCommonClasses (38ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (54ms)
+	LoadAllAssembliesAndSetupDomain (577ms)
+		LoadAssemblies (647ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (46ms)
+			TypeCache.Refresh (24ms)
+				TypeCache.ScanAssembly (1ms)
+			ScanForSourceGeneratedMonoScriptInfo (10ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (1684ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (746ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (56ms)
+			SetLoadedEditorAssemblies (7ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (146ms)
+			ProcessInitializeOnLoadAttributes (485ms)
+			ProcessInitializeOnLoadMethodAttributes (36ms)
+			AfterProcessingInitializeOnLoad (16ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (10ms)
+Refreshing native plugins compatible for Editor in 9.99 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3983 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 18 unused Assets / (30.6 KB). Loaded Objects now: 4477.
+Memory consumption went from 140.9 MB to 140.9 MB.
+Total: 4.700000 ms (FindLiveObjects: 0.550600 ms CreateObjectMapping: 0.116500 ms MarkObjects: 3.934300 ms  DeleteObjects: 0.096400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/TestProject.cs: 7b3c73c886648413fb66104ff881c645 -> a2d910abe8ba4df7ddb37cd7ec6b4d5f
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/TextInitialize.cs: bf3d840f6e02378aa97e82c740e002d5 -> 
+  custom:scripting/monoscript/fileName/AotCreateTool.cs: 3c1cf5372e699b01f39ec7af9a46db20 -> 7380e4306a830ac6fddd94eabb0b1a73
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/TestUseSharpZipLib.cs: cb827a5890859e53fed16516422d1794 -> 923bc16e219a19b1ccd141c4e9db6357
+  custom:scripting/monoscript/fileName/FolderMover.cs: ab84d53d5dcc58a539aeb3417f6ade71 -> cf7d68782ef2527c84ad569cd282439b
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/DLCYooInitialization.cs: de717696e565b7b42ca5b98510c08492 -> 0a6556d1c0fe8d0a6cb63c43fd578d24
+  custom:scripting/monoscript/fileName/TestBundleEncryption.cs: d797ad86b3b19c87f4d480f96ea012be -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/RecordPackageVersion.cs: d09b1a903b4a9cc932d50c1b6624b383 -> ffa38a3928cf87cb821bba532f740dc6
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/precompiled-assembly-types:HotScript: 763fff2e973936daf6740baca04624f6 -> 3e752bd773de3974c70a6771a1d3daaa
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/LanguageSetting.cs: 3d3a64725e8d2a468e3fb8637b76a41e -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AndroidMemoryInfo.cs: d14de150acddbe4b9177e0c447ae07cd -> 2f3dba50c0703fda58943b0f57a31b3c
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/PlayerSetting.cs: e583fe08c91fd4c8123e10e7c7ce7714 -> 37f711884c1a90bd2a093cc587035008
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/YooInitialization.cs: 3dfefa8c6ae754e9d7348b7fe785de59 -> 22cefae4076e62983e77f15f19140778
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.825 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.561 seconds
+Domain Reload Profiling: 2377ms
+	BeginReloadAssembly (240ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (7ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (55ms)
+	RebuildCommonClasses (39ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (51ms)
+	LoadAllAssembliesAndSetupDomain (472ms)
+		LoadAssemblies (563ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (37ms)
+			TypeCache.Refresh (17ms)
+				TypeCache.ScanAssembly (1ms)
+			ScanForSourceGeneratedMonoScriptInfo (9ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (1562ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (730ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (53ms)
+			SetLoadedEditorAssemblies (8ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (142ms)
+			ProcessInitializeOnLoadAttributes (477ms)
+			ProcessInitializeOnLoadMethodAttributes (34ms)
+			AfterProcessingInitializeOnLoad (16ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (10ms)
+Refreshing native plugins compatible for Editor in 9.69 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3984 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 18 unused Assets / (30.6 KB). Loaded Objects now: 4480.
+Memory consumption went from 141.2 MB to 141.1 MB.
+Total: 3.602100 ms (FindLiveObjects: 0.380000 ms CreateObjectMapping: 0.114900 ms MarkObjects: 2.996500 ms  DeleteObjects: 0.109500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/TestProject.cs: 7b3c73c886648413fb66104ff881c645 -> a2d910abe8ba4df7ddb37cd7ec6b4d5f
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/TextInitialize.cs: bf3d840f6e02378aa97e82c740e002d5 -> 
+  custom:scripting/monoscript/fileName/AotCreateTool.cs: 3c1cf5372e699b01f39ec7af9a46db20 -> 7380e4306a830ac6fddd94eabb0b1a73
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/TestUseSharpZipLib.cs: cb827a5890859e53fed16516422d1794 -> 923bc16e219a19b1ccd141c4e9db6357
+  custom:scripting/monoscript/fileName/FolderMover.cs: ab84d53d5dcc58a539aeb3417f6ade71 -> cf7d68782ef2527c84ad569cd282439b
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/DLCYooInitialization.cs: de717696e565b7b42ca5b98510c08492 -> 0a6556d1c0fe8d0a6cb63c43fd578d24
+  custom:scripting/monoscript/fileName/TestBundleEncryption.cs: d797ad86b3b19c87f4d480f96ea012be -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/RecordPackageVersion.cs: d09b1a903b4a9cc932d50c1b6624b383 -> ffa38a3928cf87cb821bba532f740dc6
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/precompiled-assembly-types:HotScript: 763fff2e973936daf6740baca04624f6 -> 3e752bd773de3974c70a6771a1d3daaa
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/LanguageSetting.cs: 3d3a64725e8d2a468e3fb8637b76a41e -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AndroidMemoryInfo.cs: d14de150acddbe4b9177e0c447ae07cd -> 2f3dba50c0703fda58943b0f57a31b3c
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/PlayerSetting.cs: e583fe08c91fd4c8123e10e7c7ce7714 -> 37f711884c1a90bd2a093cc587035008
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/YooInitialization.cs: 3dfefa8c6ae754e9d7348b7fe785de59 -> 22cefae4076e62983e77f15f19140778
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.969 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.828 seconds
+Domain Reload Profiling: 2786ms
+	BeginReloadAssembly (239ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (59ms)
+	RebuildCommonClasses (41ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (53ms)
+	LoadAllAssembliesAndSetupDomain (611ms)
+		LoadAssemblies (706ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (32ms)
+			TypeCache.Refresh (19ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (1829ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (754ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (57ms)
+			SetLoadedEditorAssemblies (7ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (146ms)
+			ProcessInitializeOnLoadAttributes (488ms)
+			ProcessInitializeOnLoadMethodAttributes (38ms)
+			AfterProcessingInitializeOnLoad (18ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (11ms)
+Refreshing native plugins compatible for Editor in 10.61 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3984 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 18 unused Assets / (30.7 KB). Loaded Objects now: 4483.
+Memory consumption went from 141.2 MB to 141.2 MB.
+Total: 3.530200 ms (FindLiveObjects: 0.422000 ms CreateObjectMapping: 0.115600 ms MarkObjects: 2.941300 ms  DeleteObjects: 0.050100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/TestProject.cs: 7b3c73c886648413fb66104ff881c645 -> a2d910abe8ba4df7ddb37cd7ec6b4d5f
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/TextInitialize.cs: bf3d840f6e02378aa97e82c740e002d5 -> 
+  custom:scripting/monoscript/fileName/AotCreateTool.cs: 3c1cf5372e699b01f39ec7af9a46db20 -> 7380e4306a830ac6fddd94eabb0b1a73
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/TestUseSharpZipLib.cs: cb827a5890859e53fed16516422d1794 -> 923bc16e219a19b1ccd141c4e9db6357
+  custom:scripting/monoscript/fileName/FolderMover.cs: ab84d53d5dcc58a539aeb3417f6ade71 -> cf7d68782ef2527c84ad569cd282439b
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/DLCYooInitialization.cs: de717696e565b7b42ca5b98510c08492 -> 0a6556d1c0fe8d0a6cb63c43fd578d24
+  custom:scripting/monoscript/fileName/TestBundleEncryption.cs: d797ad86b3b19c87f4d480f96ea012be -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/RecordPackageVersion.cs: d09b1a903b4a9cc932d50c1b6624b383 -> ffa38a3928cf87cb821bba532f740dc6
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/precompiled-assembly-types:HotScript: 763fff2e973936daf6740baca04624f6 -> 3e752bd773de3974c70a6771a1d3daaa
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/LanguageSetting.cs: 3d3a64725e8d2a468e3fb8637b76a41e -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AndroidMemoryInfo.cs: d14de150acddbe4b9177e0c447ae07cd -> 2f3dba50c0703fda58943b0f57a31b3c
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/PlayerSetting.cs: e583fe08c91fd4c8123e10e7c7ce7714 -> 37f711884c1a90bd2a093cc587035008
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/YooInitialization.cs: 3dfefa8c6ae754e9d7348b7fe785de59 -> 22cefae4076e62983e77f15f19140778
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.971 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.911 seconds
+Domain Reload Profiling: 2870ms
+	BeginReloadAssembly (231ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (56ms)
+	RebuildCommonClasses (41ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (57ms)
+	LoadAllAssembliesAndSetupDomain (617ms)
+		LoadAssemblies (708ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (32ms)
+			TypeCache.Refresh (20ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (1912ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (846ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (62ms)
+			SetLoadedEditorAssemblies (8ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (152ms)
+			ProcessInitializeOnLoadAttributes (559ms)
+			ProcessInitializeOnLoadMethodAttributes (45ms)
+			AfterProcessingInitializeOnLoad (18ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (13ms)
+Refreshing native plugins compatible for Editor in 11.78 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3984 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 18 unused Assets / (30.6 KB). Loaded Objects now: 4486.
+Memory consumption went from 141.2 MB to 141.2 MB.
+Total: 4.612400 ms (FindLiveObjects: 0.475300 ms CreateObjectMapping: 0.177400 ms MarkObjects: 3.876200 ms  DeleteObjects: 0.082000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/TestProject.cs: 7b3c73c886648413fb66104ff881c645 -> a2d910abe8ba4df7ddb37cd7ec6b4d5f
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/TextInitialize.cs: bf3d840f6e02378aa97e82c740e002d5 -> 
+  custom:scripting/monoscript/fileName/AotCreateTool.cs: 3c1cf5372e699b01f39ec7af9a46db20 -> 7380e4306a830ac6fddd94eabb0b1a73
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/TestUseSharpZipLib.cs: cb827a5890859e53fed16516422d1794 -> 923bc16e219a19b1ccd141c4e9db6357
+  custom:scripting/monoscript/fileName/FolderMover.cs: ab84d53d5dcc58a539aeb3417f6ade71 -> cf7d68782ef2527c84ad569cd282439b
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/DLCYooInitialization.cs: de717696e565b7b42ca5b98510c08492 -> 0a6556d1c0fe8d0a6cb63c43fd578d24
+  custom:scripting/monoscript/fileName/TestBundleEncryption.cs: d797ad86b3b19c87f4d480f96ea012be -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/RecordPackageVersion.cs: d09b1a903b4a9cc932d50c1b6624b383 -> ffa38a3928cf87cb821bba532f740dc6
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/precompiled-assembly-types:HotScript: 763fff2e973936daf6740baca04624f6 -> 3e752bd773de3974c70a6771a1d3daaa
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/LanguageSetting.cs: 3d3a64725e8d2a468e3fb8637b76a41e -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AndroidMemoryInfo.cs: d14de150acddbe4b9177e0c447ae07cd -> 2f3dba50c0703fda58943b0f57a31b3c
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/PlayerSetting.cs: e583fe08c91fd4c8123e10e7c7ce7714 -> 37f711884c1a90bd2a093cc587035008
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/YooInitialization.cs: 3dfefa8c6ae754e9d7348b7fe785de59 -> 22cefae4076e62983e77f15f19140778
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.934 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.729 seconds
+Domain Reload Profiling: 2650ms
+	BeginReloadAssembly (241ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (7ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (62ms)
+	RebuildCommonClasses (42ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (54ms)
+	LoadAllAssembliesAndSetupDomain (572ms)
+		LoadAssemblies (657ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (39ms)
+			TypeCache.Refresh (20ms)
+				TypeCache.ScanAssembly (1ms)
+			ScanForSourceGeneratedMonoScriptInfo (8ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (1729ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (791ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (58ms)
+			SetLoadedEditorAssemblies (8ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (154ms)
+			ProcessInitializeOnLoadAttributes (513ms)
+			ProcessInitializeOnLoadMethodAttributes (35ms)
+			AfterProcessingInitializeOnLoad (22ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (12ms)
+Refreshing native plugins compatible for Editor in 9.76 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3984 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 18 unused Assets / (30.6 KB). Loaded Objects now: 4489.
+Memory consumption went from 141.2 MB to 141.2 MB.
+Total: 3.805000 ms (FindLiveObjects: 0.479800 ms CreateObjectMapping: 0.127800 ms MarkObjects: 3.117000 ms  DeleteObjects: 0.078600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/TestProject.cs: 7b3c73c886648413fb66104ff881c645 -> a2d910abe8ba4df7ddb37cd7ec6b4d5f
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/TextInitialize.cs: bf3d840f6e02378aa97e82c740e002d5 -> 
+  custom:scripting/monoscript/fileName/AotCreateTool.cs: 3c1cf5372e699b01f39ec7af9a46db20 -> 7380e4306a830ac6fddd94eabb0b1a73
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/TestUseSharpZipLib.cs: cb827a5890859e53fed16516422d1794 -> 923bc16e219a19b1ccd141c4e9db6357
+  custom:scripting/monoscript/fileName/FolderMover.cs: ab84d53d5dcc58a539aeb3417f6ade71 -> cf7d68782ef2527c84ad569cd282439b
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/DLCYooInitialization.cs: de717696e565b7b42ca5b98510c08492 -> 0a6556d1c0fe8d0a6cb63c43fd578d24
+  custom:scripting/monoscript/fileName/TestBundleEncryption.cs: d797ad86b3b19c87f4d480f96ea012be -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/RecordPackageVersion.cs: d09b1a903b4a9cc932d50c1b6624b383 -> ffa38a3928cf87cb821bba532f740dc6
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/precompiled-assembly-types:HotScript: 763fff2e973936daf6740baca04624f6 -> 3e752bd773de3974c70a6771a1d3daaa
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/LanguageSetting.cs: 3d3a64725e8d2a468e3fb8637b76a41e -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AndroidMemoryInfo.cs: d14de150acddbe4b9177e0c447ae07cd -> 2f3dba50c0703fda58943b0f57a31b3c
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/PlayerSetting.cs: e583fe08c91fd4c8123e10e7c7ce7714 -> 37f711884c1a90bd2a093cc587035008
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/YooInitialization.cs: 3dfefa8c6ae754e9d7348b7fe785de59 -> 22cefae4076e62983e77f15f19140778
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.892 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.696 seconds
+Domain Reload Profiling: 2578ms
+	BeginReloadAssembly (236ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (57ms)
+	RebuildCommonClasses (43ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (54ms)
+	LoadAllAssembliesAndSetupDomain (536ms)
+		LoadAssemblies (623ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (39ms)
+			TypeCache.Refresh (18ms)
+				TypeCache.ScanAssembly (1ms)
+			ScanForSourceGeneratedMonoScriptInfo (9ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (1697ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (750ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (52ms)
+			SetLoadedEditorAssemblies (8ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (143ms)
+			ProcessInitializeOnLoadAttributes (495ms)
+			ProcessInitializeOnLoadMethodAttributes (35ms)
+			AfterProcessingInitializeOnLoad (18ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (12ms)
+Refreshing native plugins compatible for Editor in 13.53 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3984 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 18 unused Assets / (30.6 KB). Loaded Objects now: 4492.
+Memory consumption went from 141.2 MB to 141.2 MB.
+Total: 4.510100 ms (FindLiveObjects: 0.402800 ms CreateObjectMapping: 0.120400 ms MarkObjects: 3.884900 ms  DeleteObjects: 0.100100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/TestProject.cs: 7b3c73c886648413fb66104ff881c645 -> a2d910abe8ba4df7ddb37cd7ec6b4d5f
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/TextInitialize.cs: bf3d840f6e02378aa97e82c740e002d5 -> 
+  custom:scripting/monoscript/fileName/AotCreateTool.cs: 3c1cf5372e699b01f39ec7af9a46db20 -> 7380e4306a830ac6fddd94eabb0b1a73
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/TestUseSharpZipLib.cs: cb827a5890859e53fed16516422d1794 -> 923bc16e219a19b1ccd141c4e9db6357
+  custom:scripting/monoscript/fileName/FolderMover.cs: ab84d53d5dcc58a539aeb3417f6ade71 -> cf7d68782ef2527c84ad569cd282439b
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/DLCYooInitialization.cs: de717696e565b7b42ca5b98510c08492 -> 0a6556d1c0fe8d0a6cb63c43fd578d24
+  custom:scripting/monoscript/fileName/TestBundleEncryption.cs: d797ad86b3b19c87f4d480f96ea012be -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/RecordPackageVersion.cs: d09b1a903b4a9cc932d50c1b6624b383 -> ffa38a3928cf87cb821bba532f740dc6
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/precompiled-assembly-types:HotScript: 763fff2e973936daf6740baca04624f6 -> 3e752bd773de3974c70a6771a1d3daaa
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/LanguageSetting.cs: 3d3a64725e8d2a468e3fb8637b76a41e -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AndroidMemoryInfo.cs: d14de150acddbe4b9177e0c447ae07cd -> 2f3dba50c0703fda58943b0f57a31b3c
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/PlayerSetting.cs: e583fe08c91fd4c8123e10e7c7ce7714 -> 37f711884c1a90bd2a093cc587035008
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/YooInitialization.cs: 3dfefa8c6ae754e9d7348b7fe785de59 -> 22cefae4076e62983e77f15f19140778
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.896 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.648 seconds
+Domain Reload Profiling: 2532ms
+	BeginReloadAssembly (234ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (7ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (57ms)
+	RebuildCommonClasses (41ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (53ms)
+	LoadAllAssembliesAndSetupDomain (542ms)
+		LoadAssemblies (630ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (37ms)
+			TypeCache.Refresh (18ms)
+				TypeCache.ScanAssembly (1ms)
+			ScanForSourceGeneratedMonoScriptInfo (8ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (1648ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (747ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (56ms)
+			SetLoadedEditorAssemblies (7ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (143ms)
+			ProcessInitializeOnLoadAttributes (491ms)
+			ProcessInitializeOnLoadMethodAttributes (35ms)
+			AfterProcessingInitializeOnLoad (16ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (11ms)
+Refreshing native plugins compatible for Editor in 10.61 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3984 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 18 unused Assets / (30.6 KB). Loaded Objects now: 4495.
+Memory consumption went from 141.2 MB to 141.2 MB.
+Total: 4.202600 ms (FindLiveObjects: 0.498700 ms CreateObjectMapping: 0.117400 ms MarkObjects: 3.506900 ms  DeleteObjects: 0.077600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/TestProject.cs: 7b3c73c886648413fb66104ff881c645 -> a2d910abe8ba4df7ddb37cd7ec6b4d5f
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/TextInitialize.cs: bf3d840f6e02378aa97e82c740e002d5 -> 
+  custom:scripting/monoscript/fileName/AotCreateTool.cs: 3c1cf5372e699b01f39ec7af9a46db20 -> 7380e4306a830ac6fddd94eabb0b1a73
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/TestUseSharpZipLib.cs: cb827a5890859e53fed16516422d1794 -> 923bc16e219a19b1ccd141c4e9db6357
+  custom:scripting/monoscript/fileName/FolderMover.cs: ab84d53d5dcc58a539aeb3417f6ade71 -> cf7d68782ef2527c84ad569cd282439b
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/DLCYooInitialization.cs: de717696e565b7b42ca5b98510c08492 -> 0a6556d1c0fe8d0a6cb63c43fd578d24
+  custom:scripting/monoscript/fileName/TestBundleEncryption.cs: d797ad86b3b19c87f4d480f96ea012be -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/RecordPackageVersion.cs: d09b1a903b4a9cc932d50c1b6624b383 -> ffa38a3928cf87cb821bba532f740dc6
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/precompiled-assembly-types:HotScript: 763fff2e973936daf6740baca04624f6 -> 3e752bd773de3974c70a6771a1d3daaa
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/LanguageSetting.cs: 3d3a64725e8d2a468e3fb8637b76a41e -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AndroidMemoryInfo.cs: d14de150acddbe4b9177e0c447ae07cd -> 2f3dba50c0703fda58943b0f57a31b3c
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/PlayerSetting.cs: e583fe08c91fd4c8123e10e7c7ce7714 -> 37f711884c1a90bd2a093cc587035008
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/YooInitialization.cs: 3dfefa8c6ae754e9d7348b7fe785de59 -> 22cefae4076e62983e77f15f19140778
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.880 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.722 seconds
+Domain Reload Profiling: 2591ms
+	BeginReloadAssembly (234ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (7ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (58ms)
+	RebuildCommonClasses (40ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (53ms)
+	LoadAllAssembliesAndSetupDomain (530ms)
+		LoadAssemblies (615ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (39ms)
+			TypeCache.Refresh (19ms)
+				TypeCache.ScanAssembly (1ms)
+			ScanForSourceGeneratedMonoScriptInfo (9ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (1722ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (773ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (59ms)
+			SetLoadedEditorAssemblies (8ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (145ms)
+			ProcessInitializeOnLoadAttributes (503ms)
+			ProcessInitializeOnLoadMethodAttributes (39ms)
+			AfterProcessingInitializeOnLoad (18ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (11ms)
+Refreshing native plugins compatible for Editor in 11.17 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3984 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 18 unused Assets / (30.7 KB). Loaded Objects now: 4498.
+Memory consumption went from 141.2 MB to 141.2 MB.
+Total: 4.508100 ms (FindLiveObjects: 0.560700 ms CreateObjectMapping: 0.143300 ms MarkObjects: 3.705500 ms  DeleteObjects: 0.096400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/TestProject.cs: 7b3c73c886648413fb66104ff881c645 -> a2d910abe8ba4df7ddb37cd7ec6b4d5f
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/TextInitialize.cs: bf3d840f6e02378aa97e82c740e002d5 -> 
+  custom:scripting/monoscript/fileName/AotCreateTool.cs: 3c1cf5372e699b01f39ec7af9a46db20 -> 7380e4306a830ac6fddd94eabb0b1a73
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/TestUseSharpZipLib.cs: cb827a5890859e53fed16516422d1794 -> 923bc16e219a19b1ccd141c4e9db6357
+  custom:scripting/monoscript/fileName/FolderMover.cs: ab84d53d5dcc58a539aeb3417f6ade71 -> cf7d68782ef2527c84ad569cd282439b
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/DLCYooInitialization.cs: de717696e565b7b42ca5b98510c08492 -> 0a6556d1c0fe8d0a6cb63c43fd578d24
+  custom:scripting/monoscript/fileName/TestBundleEncryption.cs: d797ad86b3b19c87f4d480f96ea012be -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/RecordPackageVersion.cs: d09b1a903b4a9cc932d50c1b6624b383 -> ffa38a3928cf87cb821bba532f740dc6
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/precompiled-assembly-types:HotScript: 763fff2e973936daf6740baca04624f6 -> 3e752bd773de3974c70a6771a1d3daaa
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/LanguageSetting.cs: 3d3a64725e8d2a468e3fb8637b76a41e -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AndroidMemoryInfo.cs: d14de150acddbe4b9177e0c447ae07cd -> 2f3dba50c0703fda58943b0f57a31b3c
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/PlayerSetting.cs: e583fe08c91fd4c8123e10e7c7ce7714 -> 37f711884c1a90bd2a093cc587035008
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/YooInitialization.cs: 3dfefa8c6ae754e9d7348b7fe785de59 -> 22cefae4076e62983e77f15f19140778
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.953 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.973 seconds
+Domain Reload Profiling: 2912ms
+	BeginReloadAssembly (230ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (55ms)
+	RebuildCommonClasses (38ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (58ms)
+	LoadAllAssembliesAndSetupDomain (599ms)
+		LoadAssemblies (690ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (33ms)
+			TypeCache.Refresh (20ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (1974ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (880ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (61ms)
+			SetLoadedEditorAssemblies (8ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (168ms)
+			ProcessInitializeOnLoadAttributes (582ms)
+			ProcessInitializeOnLoadMethodAttributes (41ms)
+			AfterProcessingInitializeOnLoad (19ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (13ms)
+Refreshing native plugins compatible for Editor in 12.22 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3984 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 18 unused Assets / (30.6 KB). Loaded Objects now: 4501.
+Memory consumption went from 141.2 MB to 141.2 MB.
+Total: 4.552300 ms (FindLiveObjects: 0.375800 ms CreateObjectMapping: 0.241100 ms MarkObjects: 3.838800 ms  DeleteObjects: 0.094600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/TestProject.cs: 7b3c73c886648413fb66104ff881c645 -> a2d910abe8ba4df7ddb37cd7ec6b4d5f
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/TextInitialize.cs: bf3d840f6e02378aa97e82c740e002d5 -> 
+  custom:scripting/monoscript/fileName/AotCreateTool.cs: 3c1cf5372e699b01f39ec7af9a46db20 -> 7380e4306a830ac6fddd94eabb0b1a73
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/TestUseSharpZipLib.cs: cb827a5890859e53fed16516422d1794 -> 923bc16e219a19b1ccd141c4e9db6357
+  custom:scripting/monoscript/fileName/FolderMover.cs: ab84d53d5dcc58a539aeb3417f6ade71 -> cf7d68782ef2527c84ad569cd282439b
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/DLCYooInitialization.cs: de717696e565b7b42ca5b98510c08492 -> 0a6556d1c0fe8d0a6cb63c43fd578d24
+  custom:scripting/monoscript/fileName/TestBundleEncryption.cs: d797ad86b3b19c87f4d480f96ea012be -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/RecordPackageVersion.cs: d09b1a903b4a9cc932d50c1b6624b383 -> ffa38a3928cf87cb821bba532f740dc6
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/precompiled-assembly-types:HotScript: 763fff2e973936daf6740baca04624f6 -> 3e752bd773de3974c70a6771a1d3daaa
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/LanguageSetting.cs: 3d3a64725e8d2a468e3fb8637b76a41e -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AndroidMemoryInfo.cs: d14de150acddbe4b9177e0c447ae07cd -> 2f3dba50c0703fda58943b0f57a31b3c
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/PlayerSetting.cs: e583fe08c91fd4c8123e10e7c7ce7714 -> 37f711884c1a90bd2a093cc587035008
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/YooInitialization.cs: 3dfefa8c6ae754e9d7348b7fe785de59 -> 22cefae4076e62983e77f15f19140778
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.923 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.001 seconds
+Domain Reload Profiling: 2913ms
+	BeginReloadAssembly (224ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (55ms)
+	RebuildCommonClasses (38ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (54ms)
+	LoadAllAssembliesAndSetupDomain (583ms)
+		LoadAssemblies (671ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (31ms)
+			TypeCache.Refresh (19ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (2002ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (858ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (62ms)
+			SetLoadedEditorAssemblies (9ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (162ms)
+			ProcessInitializeOnLoadAttributes (565ms)
+			ProcessInitializeOnLoadMethodAttributes (39ms)
+			AfterProcessingInitializeOnLoad (21ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (13ms)
+Refreshing native plugins compatible for Editor in 11.97 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3984 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 18 unused Assets / (30.6 KB). Loaded Objects now: 4504.
+Memory consumption went from 141.2 MB to 141.2 MB.
+Total: 4.767700 ms (FindLiveObjects: 0.837500 ms CreateObjectMapping: 0.147800 ms MarkObjects: 3.656300 ms  DeleteObjects: 0.123500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/TestProject.cs: 7b3c73c886648413fb66104ff881c645 -> a2d910abe8ba4df7ddb37cd7ec6b4d5f
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/TextInitialize.cs: bf3d840f6e02378aa97e82c740e002d5 -> 
+  custom:scripting/monoscript/fileName/AotCreateTool.cs: 3c1cf5372e699b01f39ec7af9a46db20 -> 7380e4306a830ac6fddd94eabb0b1a73
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/TestUseSharpZipLib.cs: cb827a5890859e53fed16516422d1794 -> 923bc16e219a19b1ccd141c4e9db6357
+  custom:scripting/monoscript/fileName/FolderMover.cs: ab84d53d5dcc58a539aeb3417f6ade71 -> cf7d68782ef2527c84ad569cd282439b
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/DLCYooInitialization.cs: de717696e565b7b42ca5b98510c08492 -> 0a6556d1c0fe8d0a6cb63c43fd578d24
+  custom:scripting/monoscript/fileName/TestBundleEncryption.cs: d797ad86b3b19c87f4d480f96ea012be -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/RecordPackageVersion.cs: d09b1a903b4a9cc932d50c1b6624b383 -> ffa38a3928cf87cb821bba532f740dc6
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/precompiled-assembly-types:HotScript: 763fff2e973936daf6740baca04624f6 -> 3e752bd773de3974c70a6771a1d3daaa
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/LanguageSetting.cs: 3d3a64725e8d2a468e3fb8637b76a41e -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AndroidMemoryInfo.cs: d14de150acddbe4b9177e0c447ae07cd -> 2f3dba50c0703fda58943b0f57a31b3c
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/PlayerSetting.cs: e583fe08c91fd4c8123e10e7c7ce7714 -> 37f711884c1a90bd2a093cc587035008
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/YooInitialization.cs: 3dfefa8c6ae754e9d7348b7fe785de59 -> 22cefae4076e62983e77f15f19140778
+========================================================================
+Received Import Request.
+  Time since last request: 5672.141831 seconds.
+  path: Assets/Scripts/ComFirmOpration
+  artifactKey: Guid(43b2fa8a6549311449c4528dc3c65e75) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/ComFirmOpration using Guid(43b2fa8a6549311449c4528dc3c65e75) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: '570d8d6ef5fae693c230425dbc65c0a6') in 0.002833 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 26.699749 seconds.
+  path: Assets/Scripts/ComFirmOpration/ComfirmOprationControll.cs
+  artifactKey: Guid(ea83c57af3564e1448df2dec7f2f9a2e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/ComFirmOpration/ComfirmOprationControll.cs using Guid(ea83c57af3564e1448df2dec7f2f9a2e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: 'a1ca5c49b9b863835727f5e9c525e0b0') in 0.000767 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.913 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.757 seconds
+Domain Reload Profiling: 2659ms
+	BeginReloadAssembly (220ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (52ms)
+	RebuildCommonClasses (39ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (49ms)
+	LoadAllAssembliesAndSetupDomain (581ms)
+		LoadAssemblies (653ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (45ms)
+			TypeCache.Refresh (23ms)
+				TypeCache.ScanAssembly (1ms)
+			ScanForSourceGeneratedMonoScriptInfo (9ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (1758ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (765ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (57ms)
+			SetLoadedEditorAssemblies (8ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (146ms)
+			ProcessInitializeOnLoadAttributes (502ms)
+			ProcessInitializeOnLoadMethodAttributes (34ms)
+			AfterProcessingInitializeOnLoad (18ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (12ms)
+Refreshing native plugins compatible for Editor in 11.40 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3984 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 18 unused Assets / (30.6 KB). Loaded Objects now: 4508.
+Memory consumption went from 141.0 MB to 140.9 MB.
+Total: 5.188600 ms (FindLiveObjects: 0.580400 ms CreateObjectMapping: 0.163800 ms MarkObjects: 4.292300 ms  DeleteObjects: 0.149600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/TestProject.cs: 7b3c73c886648413fb66104ff881c645 -> a2d910abe8ba4df7ddb37cd7ec6b4d5f
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/TextInitialize.cs: bf3d840f6e02378aa97e82c740e002d5 -> 
+  custom:scripting/monoscript/fileName/AotCreateTool.cs: 3c1cf5372e699b01f39ec7af9a46db20 -> 7380e4306a830ac6fddd94eabb0b1a73
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/TestUseSharpZipLib.cs: cb827a5890859e53fed16516422d1794 -> 923bc16e219a19b1ccd141c4e9db6357
+  custom:scripting/monoscript/fileName/FolderMover.cs: ab84d53d5dcc58a539aeb3417f6ade71 -> cf7d68782ef2527c84ad569cd282439b
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/DLCYooInitialization.cs: de717696e565b7b42ca5b98510c08492 -> 0a6556d1c0fe8d0a6cb63c43fd578d24
+  custom:scripting/monoscript/fileName/TestBundleEncryption.cs: d797ad86b3b19c87f4d480f96ea012be -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/RecordPackageVersion.cs: d09b1a903b4a9cc932d50c1b6624b383 -> ffa38a3928cf87cb821bba532f740dc6
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/precompiled-assembly-types:HotScript: 532a63f26a461b46cb9cffbe8a6e6160 -> 3e752bd773de3974c70a6771a1d3daaa
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/LanguageSetting.cs: 3d3a64725e8d2a468e3fb8637b76a41e -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AndroidMemoryInfo.cs: d14de150acddbe4b9177e0c447ae07cd -> 2f3dba50c0703fda58943b0f57a31b3c
+  custom:scripting/monoscript/fileName/ComfirmOprationControll.cs: 171a2f675654d66fc3fefe21d4591eed -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/PlayerSetting.cs: e583fe08c91fd4c8123e10e7c7ce7714 -> 37f711884c1a90bd2a093cc587035008
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/YooInitialization.cs: 3dfefa8c6ae754e9d7348b7fe785de59 -> 22cefae4076e62983e77f15f19140778
+========================================================================
+Received Import Request.
+  Time since last request: 64.245178 seconds.
+  path: Assets/Scripts/ComFirmOpration/ComfirmOprationControl.cs
+  artifactKey: Guid(ea83c57af3564e1448df2dec7f2f9a2e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/ComFirmOpration/ComfirmOprationControl.cs using Guid(ea83c57af3564e1448df2dec7f2f9a2e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: '423713b4c7164465b6b85cc16c9bced1') in 0.003219 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 8.056088 seconds.
+  path: Assets/Scripts/ComFirmOpration/ComfirmOprationControl.cs
+  artifactKey: Guid(ea83c57af3564e1448df2dec7f2f9a2e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/ComFirmOpration/ComfirmOprationControl.cs using Guid(ea83c57af3564e1448df2dec7f2f9a2e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: '2af12f8d04d6486041e0177a9aacedeb') in 0.001000 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  1.431 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.901 seconds
+Domain Reload Profiling: 3321ms
+	BeginReloadAssembly (702ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (54ms)
+	RebuildCommonClasses (63ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (60ms)
+	LoadAllAssembliesAndSetupDomain (578ms)
+		LoadAssemblies (1127ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (47ms)
+			TypeCache.Refresh (24ms)
+				TypeCache.ScanAssembly (1ms)
+			ScanForSourceGeneratedMonoScriptInfo (10ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (1902ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (861ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (63ms)
+			SetLoadedEditorAssemblies (9ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (163ms)
+			ProcessInitializeOnLoadAttributes (566ms)
+			ProcessInitializeOnLoadMethodAttributes (41ms)
+			AfterProcessingInitializeOnLoad (19ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (12ms)
+Refreshing native plugins compatible for Editor in 12.57 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3984 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 18 unused Assets / (30.6 KB). Loaded Objects now: 4511.
+Memory consumption went from 141.0 MB to 140.9 MB.
+Total: 5.308600 ms (FindLiveObjects: 0.497400 ms CreateObjectMapping: 0.125400 ms MarkObjects: 4.518400 ms  DeleteObjects: 0.165600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/TestProject.cs: 7b3c73c886648413fb66104ff881c645 -> a2d910abe8ba4df7ddb37cd7ec6b4d5f
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/TextInitialize.cs: bf3d840f6e02378aa97e82c740e002d5 -> 
+  custom:scripting/monoscript/fileName/ComfirmOprationControl.cs: 8843de0c1270149a82c8b4dd691b37ec -> 
+  custom:scripting/monoscript/fileName/AotCreateTool.cs: 3c1cf5372e699b01f39ec7af9a46db20 -> 7380e4306a830ac6fddd94eabb0b1a73
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/TestUseSharpZipLib.cs: cb827a5890859e53fed16516422d1794 -> 923bc16e219a19b1ccd141c4e9db6357
+  custom:scripting/monoscript/fileName/FolderMover.cs: ab84d53d5dcc58a539aeb3417f6ade71 -> cf7d68782ef2527c84ad569cd282439b
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/DLCYooInitialization.cs: de717696e565b7b42ca5b98510c08492 -> 0a6556d1c0fe8d0a6cb63c43fd578d24
+  custom:scripting/monoscript/fileName/TestBundleEncryption.cs: d797ad86b3b19c87f4d480f96ea012be -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/RecordPackageVersion.cs: d09b1a903b4a9cc932d50c1b6624b383 -> ffa38a3928cf87cb821bba532f740dc6
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/precompiled-assembly-types:HotScript: 5f88af7b29f5f3dc50703c2c5bc2dc95 -> 3e752bd773de3974c70a6771a1d3daaa
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/LanguageSetting.cs: 3d3a64725e8d2a468e3fb8637b76a41e -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AndroidMemoryInfo.cs: d14de150acddbe4b9177e0c447ae07cd -> 2f3dba50c0703fda58943b0f57a31b3c
+  custom:scripting/monoscript/fileName/ComfirmOprationControll.cs: 171a2f675654d66fc3fefe21d4591eed -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/PlayerSetting.cs: e583fe08c91fd4c8123e10e7c7ce7714 -> 37f711884c1a90bd2a093cc587035008
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/YooInitialization.cs: 3dfefa8c6ae754e9d7348b7fe785de59 -> 22cefae4076e62983e77f15f19140778
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.927 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.749 seconds
+Domain Reload Profiling: 2665ms
+	BeginReloadAssembly (235ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (60ms)
+	RebuildCommonClasses (42ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (56ms)
+	LoadAllAssembliesAndSetupDomain (568ms)
+		LoadAssemblies (649ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (44ms)
+			TypeCache.Refresh (22ms)
+				TypeCache.ScanAssembly (1ms)
+			ScanForSourceGeneratedMonoScriptInfo (10ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (1750ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (760ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (54ms)
+			SetLoadedEditorAssemblies (7ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (143ms)
+			ProcessInitializeOnLoadAttributes (499ms)
+			ProcessInitializeOnLoadMethodAttributes (35ms)
+			AfterProcessingInitializeOnLoad (21ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (11ms)
+Refreshing native plugins compatible for Editor in 12.18 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3985 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 18 unused Assets / (30.6 KB). Loaded Objects now: 4514.
+Memory consumption went from 141.2 MB to 141.2 MB.
+Total: 4.303800 ms (FindLiveObjects: 0.409200 ms CreateObjectMapping: 0.113700 ms MarkObjects: 3.706800 ms  DeleteObjects: 0.071400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/TestProject.cs: 7b3c73c886648413fb66104ff881c645 -> a2d910abe8ba4df7ddb37cd7ec6b4d5f
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/TextInitialize.cs: bf3d840f6e02378aa97e82c740e002d5 -> 
+  custom:scripting/monoscript/fileName/ComfirmOprationControl.cs: 8843de0c1270149a82c8b4dd691b37ec -> 
+  custom:scripting/monoscript/fileName/AotCreateTool.cs: 3c1cf5372e699b01f39ec7af9a46db20 -> 7380e4306a830ac6fddd94eabb0b1a73
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/TestUseSharpZipLib.cs: cb827a5890859e53fed16516422d1794 -> 923bc16e219a19b1ccd141c4e9db6357
+  custom:scripting/monoscript/fileName/FolderMover.cs: ab84d53d5dcc58a539aeb3417f6ade71 -> cf7d68782ef2527c84ad569cd282439b
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/DLCYooInitialization.cs: de717696e565b7b42ca5b98510c08492 -> 0a6556d1c0fe8d0a6cb63c43fd578d24
+  custom:scripting/monoscript/fileName/TestBundleEncryption.cs: d797ad86b3b19c87f4d480f96ea012be -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/RecordPackageVersion.cs: d09b1a903b4a9cc932d50c1b6624b383 -> ffa38a3928cf87cb821bba532f740dc6
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/precompiled-assembly-types:HotScript: 5f88af7b29f5f3dc50703c2c5bc2dc95 -> 3e752bd773de3974c70a6771a1d3daaa
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/LanguageSetting.cs: 3d3a64725e8d2a468e3fb8637b76a41e -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AndroidMemoryInfo.cs: d14de150acddbe4b9177e0c447ae07cd -> 2f3dba50c0703fda58943b0f57a31b3c
+  custom:scripting/monoscript/fileName/ComfirmOprationControll.cs: 171a2f675654d66fc3fefe21d4591eed -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/PlayerSetting.cs: e583fe08c91fd4c8123e10e7c7ce7714 -> 37f711884c1a90bd2a093cc587035008
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/YooInitialization.cs: 3dfefa8c6ae754e9d7348b7fe785de59 -> 22cefae4076e62983e77f15f19140778
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.894 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.875 seconds
+Domain Reload Profiling: 2758ms
+	BeginReloadAssembly (236ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (58ms)
+	RebuildCommonClasses (41ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (53ms)
+	LoadAllAssembliesAndSetupDomain (541ms)
+		LoadAssemblies (626ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (40ms)
+			TypeCache.Refresh (20ms)
+				TypeCache.ScanAssembly (1ms)
+			ScanForSourceGeneratedMonoScriptInfo (9ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (1875ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (757ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (52ms)
+			SetLoadedEditorAssemblies (8ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (143ms)
+			ProcessInitializeOnLoadAttributes (498ms)
+			ProcessInitializeOnLoadMethodAttributes (35ms)
+			AfterProcessingInitializeOnLoad (21ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (11ms)
+Refreshing native plugins compatible for Editor in 11.59 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3985 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 18 unused Assets / (30.5 KB). Loaded Objects now: 4517.
+Memory consumption went from 141.2 MB to 141.2 MB.
+Total: 4.187300 ms (FindLiveObjects: 0.458100 ms CreateObjectMapping: 0.157300 ms MarkObjects: 3.494100 ms  DeleteObjects: 0.075800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/TestProject.cs: 7b3c73c886648413fb66104ff881c645 -> a2d910abe8ba4df7ddb37cd7ec6b4d5f
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/TextInitialize.cs: bf3d840f6e02378aa97e82c740e002d5 -> 
+  custom:scripting/monoscript/fileName/ComfirmOprationControl.cs: 8843de0c1270149a82c8b4dd691b37ec -> 
+  custom:scripting/monoscript/fileName/AotCreateTool.cs: 3c1cf5372e699b01f39ec7af9a46db20 -> 7380e4306a830ac6fddd94eabb0b1a73
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/TestUseSharpZipLib.cs: cb827a5890859e53fed16516422d1794 -> 923bc16e219a19b1ccd141c4e9db6357
+  custom:scripting/monoscript/fileName/FolderMover.cs: ab84d53d5dcc58a539aeb3417f6ade71 -> cf7d68782ef2527c84ad569cd282439b
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/DLCYooInitialization.cs: de717696e565b7b42ca5b98510c08492 -> 0a6556d1c0fe8d0a6cb63c43fd578d24
+  custom:scripting/monoscript/fileName/TestBundleEncryption.cs: d797ad86b3b19c87f4d480f96ea012be -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/RecordPackageVersion.cs: d09b1a903b4a9cc932d50c1b6624b383 -> ffa38a3928cf87cb821bba532f740dc6
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/precompiled-assembly-types:HotScript: 5f88af7b29f5f3dc50703c2c5bc2dc95 -> 3e752bd773de3974c70a6771a1d3daaa
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/LanguageSetting.cs: 3d3a64725e8d2a468e3fb8637b76a41e -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AndroidMemoryInfo.cs: d14de150acddbe4b9177e0c447ae07cd -> 2f3dba50c0703fda58943b0f57a31b3c
+  custom:scripting/monoscript/fileName/ComfirmOprationControll.cs: 171a2f675654d66fc3fefe21d4591eed -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/PlayerSetting.cs: e583fe08c91fd4c8123e10e7c7ce7714 -> 37f711884c1a90bd2a093cc587035008
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/YooInitialization.cs: 3dfefa8c6ae754e9d7348b7fe785de59 -> 22cefae4076e62983e77f15f19140778
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.960 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.761 seconds
+Domain Reload Profiling: 2706ms
+	BeginReloadAssembly (237ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (56ms)
+	RebuildCommonClasses (42ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (64ms)
+	LoadAllAssembliesAndSetupDomain (587ms)
+		LoadAssemblies (674ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (41ms)
+			TypeCache.Refresh (20ms)
+				TypeCache.ScanAssembly (1ms)
+			ScanForSourceGeneratedMonoScriptInfo (9ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (1762ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (779ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (62ms)
+			SetLoadedEditorAssemblies (8ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (147ms)
+			ProcessInitializeOnLoadAttributes (504ms)
+			ProcessInitializeOnLoadMethodAttributes (38ms)
+			AfterProcessingInitializeOnLoad (19ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (12ms)
+Refreshing native plugins compatible for Editor in 11.39 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3985 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 18 unused Assets / (30.5 KB). Loaded Objects now: 4520.
+Memory consumption went from 141.2 MB to 141.2 MB.
+Total: 4.117200 ms (FindLiveObjects: 0.498700 ms CreateObjectMapping: 0.140700 ms MarkObjects: 3.384900 ms  DeleteObjects: 0.090400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/TestProject.cs: 7b3c73c886648413fb66104ff881c645 -> a2d910abe8ba4df7ddb37cd7ec6b4d5f
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/TextInitialize.cs: bf3d840f6e02378aa97e82c740e002d5 -> 
+  custom:scripting/monoscript/fileName/ComfirmOprationControl.cs: 8843de0c1270149a82c8b4dd691b37ec -> 
+  custom:scripting/monoscript/fileName/AotCreateTool.cs: 3c1cf5372e699b01f39ec7af9a46db20 -> 7380e4306a830ac6fddd94eabb0b1a73
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/TestUseSharpZipLib.cs: cb827a5890859e53fed16516422d1794 -> 923bc16e219a19b1ccd141c4e9db6357
+  custom:scripting/monoscript/fileName/FolderMover.cs: ab84d53d5dcc58a539aeb3417f6ade71 -> cf7d68782ef2527c84ad569cd282439b
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/DLCYooInitialization.cs: de717696e565b7b42ca5b98510c08492 -> 0a6556d1c0fe8d0a6cb63c43fd578d24
+  custom:scripting/monoscript/fileName/TestBundleEncryption.cs: d797ad86b3b19c87f4d480f96ea012be -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/RecordPackageVersion.cs: d09b1a903b4a9cc932d50c1b6624b383 -> ffa38a3928cf87cb821bba532f740dc6
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/precompiled-assembly-types:HotScript: 5f88af7b29f5f3dc50703c2c5bc2dc95 -> 3e752bd773de3974c70a6771a1d3daaa
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/LanguageSetting.cs: 3d3a64725e8d2a468e3fb8637b76a41e -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AndroidMemoryInfo.cs: d14de150acddbe4b9177e0c447ae07cd -> 2f3dba50c0703fda58943b0f57a31b3c
+  custom:scripting/monoscript/fileName/ComfirmOprationControll.cs: 171a2f675654d66fc3fefe21d4591eed -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/PlayerSetting.cs: e583fe08c91fd4c8123e10e7c7ce7714 -> 37f711884c1a90bd2a093cc587035008
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/YooInitialization.cs: 3dfefa8c6ae754e9d7348b7fe785de59 -> 22cefae4076e62983e77f15f19140778
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.917 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.777 seconds
+Domain Reload Profiling: 2683ms
+	BeginReloadAssembly (243ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (7ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (63ms)
+	RebuildCommonClasses (40ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (52ms)
+	LoadAllAssembliesAndSetupDomain (557ms)
+		LoadAssemblies (643ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (42ms)
+			TypeCache.Refresh (20ms)
+				TypeCache.ScanAssembly (1ms)
+			ScanForSourceGeneratedMonoScriptInfo (10ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (1778ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (758ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (57ms)
+			SetLoadedEditorAssemblies (8ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (147ms)
+			ProcessInitializeOnLoadAttributes (494ms)
+			ProcessInitializeOnLoadMethodAttributes (36ms)
+			AfterProcessingInitializeOnLoad (16ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (12ms)
+Refreshing native plugins compatible for Editor in 10.63 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3985 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 18 unused Assets / (30.6 KB). Loaded Objects now: 4523.
+Memory consumption went from 141.2 MB to 141.2 MB.
+Total: 4.133000 ms (FindLiveObjects: 0.409800 ms CreateObjectMapping: 0.119800 ms MarkObjects: 3.528500 ms  DeleteObjects: 0.073400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/TestProject.cs: 7b3c73c886648413fb66104ff881c645 -> a2d910abe8ba4df7ddb37cd7ec6b4d5f
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/TextInitialize.cs: bf3d840f6e02378aa97e82c740e002d5 -> 
+  custom:scripting/monoscript/fileName/ComfirmOprationControl.cs: 8843de0c1270149a82c8b4dd691b37ec -> 
+  custom:scripting/monoscript/fileName/AotCreateTool.cs: 3c1cf5372e699b01f39ec7af9a46db20 -> 7380e4306a830ac6fddd94eabb0b1a73
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/TestUseSharpZipLib.cs: cb827a5890859e53fed16516422d1794 -> 923bc16e219a19b1ccd141c4e9db6357
+  custom:scripting/monoscript/fileName/FolderMover.cs: ab84d53d5dcc58a539aeb3417f6ade71 -> cf7d68782ef2527c84ad569cd282439b
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/DLCYooInitialization.cs: de717696e565b7b42ca5b98510c08492 -> 0a6556d1c0fe8d0a6cb63c43fd578d24
+  custom:scripting/monoscript/fileName/TestBundleEncryption.cs: d797ad86b3b19c87f4d480f96ea012be -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/RecordPackageVersion.cs: d09b1a903b4a9cc932d50c1b6624b383 -> ffa38a3928cf87cb821bba532f740dc6
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/precompiled-assembly-types:HotScript: 5f88af7b29f5f3dc50703c2c5bc2dc95 -> 3e752bd773de3974c70a6771a1d3daaa
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/LanguageSetting.cs: 3d3a64725e8d2a468e3fb8637b76a41e -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AndroidMemoryInfo.cs: d14de150acddbe4b9177e0c447ae07cd -> 2f3dba50c0703fda58943b0f57a31b3c
+  custom:scripting/monoscript/fileName/ComfirmOprationControll.cs: 171a2f675654d66fc3fefe21d4591eed -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/PlayerSetting.cs: e583fe08c91fd4c8123e10e7c7ce7714 -> 37f711884c1a90bd2a093cc587035008
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/YooInitialization.cs: 3dfefa8c6ae754e9d7348b7fe785de59 -> 22cefae4076e62983e77f15f19140778
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.927 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.809 seconds
+Domain Reload Profiling: 2724ms
+	BeginReloadAssembly (243ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (7ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (57ms)
+	RebuildCommonClasses (41ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (56ms)
+	LoadAllAssembliesAndSetupDomain (562ms)
+		LoadAssemblies (648ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (45ms)
+			TypeCache.Refresh (22ms)
+				TypeCache.ScanAssembly (1ms)
+			ScanForSourceGeneratedMonoScriptInfo (10ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (1809ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (753ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (57ms)
+			SetLoadedEditorAssemblies (8ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (152ms)
+			ProcessInitializeOnLoadAttributes (485ms)
+			ProcessInitializeOnLoadMethodAttributes (33ms)
+			AfterProcessingInitializeOnLoad (18ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (11ms)
+Refreshing native plugins compatible for Editor in 11.33 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3985 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 18 unused Assets / (30.5 KB). Loaded Objects now: 4526.
+Memory consumption went from 141.2 MB to 141.2 MB.
+Total: 4.071900 ms (FindLiveObjects: 0.442000 ms CreateObjectMapping: 0.120800 ms MarkObjects: 3.451900 ms  DeleteObjects: 0.055600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/TestProject.cs: 7b3c73c886648413fb66104ff881c645 -> a2d910abe8ba4df7ddb37cd7ec6b4d5f
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/TextInitialize.cs: bf3d840f6e02378aa97e82c740e002d5 -> 
+  custom:scripting/monoscript/fileName/ComfirmOprationControl.cs: 8843de0c1270149a82c8b4dd691b37ec -> 
+  custom:scripting/monoscript/fileName/AotCreateTool.cs: 3c1cf5372e699b01f39ec7af9a46db20 -> 7380e4306a830ac6fddd94eabb0b1a73
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/TestUseSharpZipLib.cs: cb827a5890859e53fed16516422d1794 -> 923bc16e219a19b1ccd141c4e9db6357
+  custom:scripting/monoscript/fileName/FolderMover.cs: ab84d53d5dcc58a539aeb3417f6ade71 -> cf7d68782ef2527c84ad569cd282439b
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/DLCYooInitialization.cs: de717696e565b7b42ca5b98510c08492 -> 0a6556d1c0fe8d0a6cb63c43fd578d24
+  custom:scripting/monoscript/fileName/TestBundleEncryption.cs: d797ad86b3b19c87f4d480f96ea012be -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/RecordPackageVersion.cs: d09b1a903b4a9cc932d50c1b6624b383 -> ffa38a3928cf87cb821bba532f740dc6
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/precompiled-assembly-types:HotScript: 5f88af7b29f5f3dc50703c2c5bc2dc95 -> 3e752bd773de3974c70a6771a1d3daaa
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/LanguageSetting.cs: 3d3a64725e8d2a468e3fb8637b76a41e -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AndroidMemoryInfo.cs: d14de150acddbe4b9177e0c447ae07cd -> 2f3dba50c0703fda58943b0f57a31b3c
+  custom:scripting/monoscript/fileName/ComfirmOprationControll.cs: 171a2f675654d66fc3fefe21d4591eed -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/PlayerSetting.cs: e583fe08c91fd4c8123e10e7c7ce7714 -> 37f711884c1a90bd2a093cc587035008
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/YooInitialization.cs: 3dfefa8c6ae754e9d7348b7fe785de59 -> 22cefae4076e62983e77f15f19140778
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.876 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.719 seconds
+Domain Reload Profiling: 2583ms
+	BeginReloadAssembly (232ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (56ms)
+	RebuildCommonClasses (41ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (56ms)
+	LoadAllAssembliesAndSetupDomain (522ms)
+		LoadAssemblies (608ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (39ms)
+			TypeCache.Refresh (19ms)
+				TypeCache.ScanAssembly (1ms)
+			ScanForSourceGeneratedMonoScriptInfo (8ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (1719ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (783ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (54ms)
+			SetLoadedEditorAssemblies (8ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (154ms)
+			ProcessInitializeOnLoadAttributes (512ms)
+			ProcessInitializeOnLoadMethodAttributes (36ms)
+			AfterProcessingInitializeOnLoad (18ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (11ms)
+Refreshing native plugins compatible for Editor in 13.53 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3985 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 18 unused Assets / (30.5 KB). Loaded Objects now: 4529.
+Memory consumption went from 141.2 MB to 141.2 MB.
+Total: 3.528100 ms (FindLiveObjects: 0.443800 ms CreateObjectMapping: 0.121700 ms MarkObjects: 2.907900 ms  DeleteObjects: 0.052800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/TestProject.cs: 7b3c73c886648413fb66104ff881c645 -> a2d910abe8ba4df7ddb37cd7ec6b4d5f
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/TextInitialize.cs: bf3d840f6e02378aa97e82c740e002d5 -> 
+  custom:scripting/monoscript/fileName/ComfirmOprationControl.cs: 8843de0c1270149a82c8b4dd691b37ec -> 
+  custom:scripting/monoscript/fileName/AotCreateTool.cs: 3c1cf5372e699b01f39ec7af9a46db20 -> 7380e4306a830ac6fddd94eabb0b1a73
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/TestUseSharpZipLib.cs: cb827a5890859e53fed16516422d1794 -> 923bc16e219a19b1ccd141c4e9db6357
+  custom:scripting/monoscript/fileName/FolderMover.cs: ab84d53d5dcc58a539aeb3417f6ade71 -> cf7d68782ef2527c84ad569cd282439b
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/DLCYooInitialization.cs: de717696e565b7b42ca5b98510c08492 -> 0a6556d1c0fe8d0a6cb63c43fd578d24
+  custom:scripting/monoscript/fileName/TestBundleEncryption.cs: d797ad86b3b19c87f4d480f96ea012be -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/RecordPackageVersion.cs: d09b1a903b4a9cc932d50c1b6624b383 -> ffa38a3928cf87cb821bba532f740dc6
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/precompiled-assembly-types:HotScript: 5f88af7b29f5f3dc50703c2c5bc2dc95 -> 3e752bd773de3974c70a6771a1d3daaa
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/LanguageSetting.cs: 3d3a64725e8d2a468e3fb8637b76a41e -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AndroidMemoryInfo.cs: d14de150acddbe4b9177e0c447ae07cd -> 2f3dba50c0703fda58943b0f57a31b3c
+  custom:scripting/monoscript/fileName/ComfirmOprationControll.cs: 171a2f675654d66fc3fefe21d4591eed -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/PlayerSetting.cs: e583fe08c91fd4c8123e10e7c7ce7714 -> 37f711884c1a90bd2a093cc587035008
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/YooInitialization.cs: 3dfefa8c6ae754e9d7348b7fe785de59 -> 22cefae4076e62983e77f15f19140778
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.929 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.717 seconds
+Domain Reload Profiling: 2632ms
+	BeginReloadAssembly (251ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (67ms)
+	RebuildCommonClasses (40ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (57ms)
+	LoadAllAssembliesAndSetupDomain (553ms)
+		LoadAssemblies (641ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (40ms)
+			TypeCache.Refresh (19ms)
+				TypeCache.ScanAssembly (1ms)
+			ScanForSourceGeneratedMonoScriptInfo (9ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (1718ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (743ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (54ms)
+			SetLoadedEditorAssemblies (8ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (145ms)
+			ProcessInitializeOnLoadAttributes (486ms)
+			ProcessInitializeOnLoadMethodAttributes (34ms)
+			AfterProcessingInitializeOnLoad (18ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (11ms)
+Refreshing native plugins compatible for Editor in 10.32 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3985 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 18 unused Assets / (30.6 KB). Loaded Objects now: 4532.
+Memory consumption went from 141.2 MB to 141.2 MB.
+Total: 3.886300 ms (FindLiveObjects: 0.626500 ms CreateObjectMapping: 0.181300 ms MarkObjects: 3.025000 ms  DeleteObjects: 0.052200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/TestProject.cs: 7b3c73c886648413fb66104ff881c645 -> a2d910abe8ba4df7ddb37cd7ec6b4d5f
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/TextInitialize.cs: bf3d840f6e02378aa97e82c740e002d5 -> 
+  custom:scripting/monoscript/fileName/ComfirmOprationControl.cs: 8843de0c1270149a82c8b4dd691b37ec -> 
+  custom:scripting/monoscript/fileName/AotCreateTool.cs: 3c1cf5372e699b01f39ec7af9a46db20 -> 7380e4306a830ac6fddd94eabb0b1a73
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/TestUseSharpZipLib.cs: cb827a5890859e53fed16516422d1794 -> 923bc16e219a19b1ccd141c4e9db6357
+  custom:scripting/monoscript/fileName/FolderMover.cs: ab84d53d5dcc58a539aeb3417f6ade71 -> cf7d68782ef2527c84ad569cd282439b
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/DLCYooInitialization.cs: de717696e565b7b42ca5b98510c08492 -> 0a6556d1c0fe8d0a6cb63c43fd578d24
+  custom:scripting/monoscript/fileName/TestBundleEncryption.cs: d797ad86b3b19c87f4d480f96ea012be -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/RecordPackageVersion.cs: d09b1a903b4a9cc932d50c1b6624b383 -> ffa38a3928cf87cb821bba532f740dc6
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/precompiled-assembly-types:HotScript: 5f88af7b29f5f3dc50703c2c5bc2dc95 -> 3e752bd773de3974c70a6771a1d3daaa
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/LanguageSetting.cs: 3d3a64725e8d2a468e3fb8637b76a41e -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AndroidMemoryInfo.cs: d14de150acddbe4b9177e0c447ae07cd -> 2f3dba50c0703fda58943b0f57a31b3c
+  custom:scripting/monoscript/fileName/ComfirmOprationControll.cs: 171a2f675654d66fc3fefe21d4591eed -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/PlayerSetting.cs: e583fe08c91fd4c8123e10e7c7ce7714 -> 37f711884c1a90bd2a093cc587035008
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/YooInitialization.cs: 3dfefa8c6ae754e9d7348b7fe785de59 -> 22cefae4076e62983e77f15f19140778
+========================================================================
+Received Import Request.
+  Time since last request: 5079.934463 seconds.
+  path: Assets/NewLineageMImage/UI/MainImg
+  artifactKey: Guid(de08e6f337103b54ab2c7baf8779a72f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/NewLineageMImage/UI/MainImg using Guid(de08e6f337103b54ab2c7baf8779a72f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: '792d5ac75c139f0fc9ff22ad4deb4fdb') in 0.003674 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0

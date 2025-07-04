@@ -1,0 +1,932 @@
+fileFormatVersion: 2
+guid: d867106b318cd734c9d1fd9531e2d6b9
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1845
+        width: 443
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cb5568b6fbc8c34b8991062e25d750d
+      internalID: -1288129356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_1
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 1845
+        width: 443
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 906610ebca4df59419267d26f417d31c
+      internalID: 1204165067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_2
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 1845
+        width: 443
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78c715b6540481e4bb2e4d053ac819cf
+      internalID: 847319866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_3
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 1845
+        width: 443
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2002e7560ed0ca74392e5eefaa331ce8
+      internalID: 1859125639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_4
+      rect:
+        serializedVersion: 2
+        x: 1787
+        y: 1745
+        width: 225
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ab4e1373fe6f114082a09299bb36dc0
+      internalID: 166640242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_5
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1236
+        width: 443
+        height: 606
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b6b26543e6b12946845fbfbf3e37ce7
+      internalID: -1557437944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_6
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 1236
+        width: 443
+        height: 606
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22ed7b0f80d1b494fbe4c9a5bbd7ff74
+      internalID: 810702858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_7
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 1236
+        width: 443
+        height: 606
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d1d30032abfbf845bbd7eeea25a47d9
+      internalID: -1081143682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_8
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 1236
+        width: 443
+        height: 606
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ecda48c871451c4483666d1426bd2fe
+      internalID: -1243572049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_9
+      rect:
+        serializedVersion: 2
+        x: 1787
+        y: 1442
+        width: 225
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1e5de416efbc8e42887c24ab846e003
+      internalID: 1679331953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_10
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1032
+        width: 443
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac60b552aef5fe04b84f2931c9537da1
+      internalID: 483940667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_11
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 1032
+        width: 443
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50b807cd456d4524b9268c511f6394e4
+      internalID: 762044915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_12
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 1032
+        width: 443
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2de3f26872feef4f9fabac5274df3a9
+      internalID: -540039402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_13
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 1237
+        width: 444
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1732409ecb78a64499518620c699fb0
+      internalID: 527988499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_14
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 830
+        width: 443
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 576abf78edbd53547b02b0a2f029c52b
+      internalID: 1077162443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_15
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 830
+        width: 443
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08fc202b03ae9cc46bae5ca46657f665
+      internalID: -866717464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_16
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 830
+        width: 443
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0995747cfde9b343b904953a67f6ba7
+      internalID: -1064636912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_17
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 805
+        width: 300
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: baa949e9a68e5cd4abe21348cb5b88ef
+      internalID: -182491069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_18
+      rect:
+        serializedVersion: 2
+        x: 1644
+        y: 608
+        width: 300
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f5ef74180363d747b3a1b86eb94f34d
+      internalID: 1568410068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_19
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 602
+        width: 300
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e075a4d110194c49889e3cddb47cd2c
+      internalID: 1924342680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_20
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 602
+        width: 300
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 614cc7d2e2af7734b91c53c7d441f59b
+      internalID: -702164190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_21
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 602
+        width: 300
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f01bf9131adb38a41bcc15874020f274
+      internalID: 1299902411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_22
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 602
+        width: 300
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7770053eaba62fb4c94cd66bfa9a90e2
+      internalID: -612363326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_23
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 577
+        width: 300
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2868a1b20fe41ca40896444748e3411b
+      internalID: -272326402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_24
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 380
+        width: 300
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1186bccd8df58674d8b4efa3e1a48e7e
+      internalID: -235785662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_25
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 374
+        width: 300
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fec1b340389859542947e5d1dd98a03b
+      internalID: 527572055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_26
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 374
+        width: 300
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3fcc1570e6166946b96807cdaf9fca8
+      internalID: 567400224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_27
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 374
+        width: 300
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8531361fbea5ec245ac82bf8b3649e5f
+      internalID: -991338223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_28
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 374
+        width: 300
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dfeff0599f14ac4c9ef4eca9509263d
+      internalID: -1376076842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_29
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 349
+        width: 300
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90ec45f588bab044db2033109dfb2cda
+      internalID: -2146511411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_30
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 152
+        width: 300
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2782f12af0c62d74da65bce3dfabd5fd
+      internalID: -1902005823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_31
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 146
+        width: 300
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fff57cb7bb64b0c40a8652efacfc2460
+      internalID: -5017822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_32
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 146
+        width: 300
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29b723338ac03ed4ca8c03c1c6593559
+      internalID: 116087442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_33
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 146
+        width: 300
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6088c1ba654bcd640aeda26383855d6d
+      internalID: 2035407744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_34
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 146
+        width: 300
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32f5d62f17e46374aaee979ae40021ba
+      internalID: -76472502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Shockwave_35
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 121
+        width: 300
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d97cf8616a107804c8ca0f5d9d8fde07
+      internalID: -1725531254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Atlas_Z_Fx_Seet_Shockwave_0: -1288129356
+      Atlas_Z_Fx_Seet_Shockwave_1: 1204165067
+      Atlas_Z_Fx_Seet_Shockwave_10: 483940667
+      Atlas_Z_Fx_Seet_Shockwave_11: 762044915
+      Atlas_Z_Fx_Seet_Shockwave_12: -540039402
+      Atlas_Z_Fx_Seet_Shockwave_13: 527988499
+      Atlas_Z_Fx_Seet_Shockwave_14: 1077162443
+      Atlas_Z_Fx_Seet_Shockwave_15: -866717464
+      Atlas_Z_Fx_Seet_Shockwave_16: -1064636912
+      Atlas_Z_Fx_Seet_Shockwave_17: -182491069
+      Atlas_Z_Fx_Seet_Shockwave_18: 1568410068
+      Atlas_Z_Fx_Seet_Shockwave_19: 1924342680
+      Atlas_Z_Fx_Seet_Shockwave_2: 847319866
+      Atlas_Z_Fx_Seet_Shockwave_20: -702164190
+      Atlas_Z_Fx_Seet_Shockwave_21: 1299902411
+      Atlas_Z_Fx_Seet_Shockwave_22: -612363326
+      Atlas_Z_Fx_Seet_Shockwave_23: -272326402
+      Atlas_Z_Fx_Seet_Shockwave_24: -235785662
+      Atlas_Z_Fx_Seet_Shockwave_25: 527572055
+      Atlas_Z_Fx_Seet_Shockwave_26: 567400224
+      Atlas_Z_Fx_Seet_Shockwave_27: -991338223
+      Atlas_Z_Fx_Seet_Shockwave_28: -1376076842
+      Atlas_Z_Fx_Seet_Shockwave_29: -2146511411
+      Atlas_Z_Fx_Seet_Shockwave_3: 1859125639
+      Atlas_Z_Fx_Seet_Shockwave_30: -1902005823
+      Atlas_Z_Fx_Seet_Shockwave_31: -5017822
+      Atlas_Z_Fx_Seet_Shockwave_32: 116087442
+      Atlas_Z_Fx_Seet_Shockwave_33: 2035407744
+      Atlas_Z_Fx_Seet_Shockwave_34: -76472502
+      Atlas_Z_Fx_Seet_Shockwave_35: -1725531254
+      Atlas_Z_Fx_Seet_Shockwave_4: 166640242
+      Atlas_Z_Fx_Seet_Shockwave_5: -1557437944
+      Atlas_Z_Fx_Seet_Shockwave_6: 810702858
+      Atlas_Z_Fx_Seet_Shockwave_7: -1081143682
+      Atlas_Z_Fx_Seet_Shockwave_8: -1243572049
+      Atlas_Z_Fx_Seet_Shockwave_9: 1679331953
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

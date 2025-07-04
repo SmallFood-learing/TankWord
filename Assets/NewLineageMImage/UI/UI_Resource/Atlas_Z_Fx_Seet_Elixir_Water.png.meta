@@ -1,0 +1,2450 @@
+fileFormatVersion: 2
+guid: 87b65d880a73480449cf8c67fc1609cb
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 888
+        width: 138
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4999e2472da80b4aa3ce551ebfaccd6
+      internalID: 119810421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_1
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 888
+        width: 150
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de6d1faad3ce1e84e8c2a78e2ba42e41
+      internalID: -1942125296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_2
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 888
+        width: 138
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23ecfb510ec011a46a0ee78d68eaf157
+      internalID: 1907549298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_3
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 888
+        width: 144
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 630fdc50e764af243a240b7dce3e686e
+      internalID: -1889041813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_4
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 882
+        width: 120
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f67a75a0779c15f4caac668a8c494fec
+      internalID: 1785431296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_5
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 1014
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffdc457864029ff479b846c610d0e840
+      internalID: -1003227281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_6
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 733
+        width: 144
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42b8e20530baf7341adb738d42d701d0
+      internalID: 577033574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_7
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 996
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 141405853e392f74383835093ec6a884
+      internalID: 1682901170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_8
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 876
+        width: 133
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 067e35c00f493d24780c18db5990e38a
+      internalID: -1071146882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_9
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 910
+        width: 48
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0eed2e72edff424b8347cfef1d9c24a
+      internalID: -298830352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_10
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 900
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79f3d7faeb16c9f49b410e197c8ed067
+      internalID: -705685681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_11
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 888
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1785855939bf3b4e919ab4f017b2530
+      internalID: -1380793709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_12
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 876
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 983d2b05df9948d49a91b43aa6048ce3
+      internalID: 536053159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_13
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 882
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6d77f83344f43d42b8520846ac0567e
+      internalID: -1861397232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_14
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 882
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbbcf97f866d4264a8a57ca39efac8a0
+      internalID: 2035301444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_15
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 750
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25fb4b8fd3d67a741ae0d6eeda4a3c07
+      internalID: -274595025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_16
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 876
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef620096207188a48b897ddfaa741c22
+      internalID: -1214738794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_17
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 864
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d077eed7982e033478c6a2e1095a7ade
+      internalID: -630735253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_18
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 750
+        width: 144
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fa6116f03b243340973b6bbee15e4d2
+      internalID: -2034547379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_19
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 870
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3596e986ad597a4990aa791bf27f8f0
+      internalID: 836119874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_20
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 720
+        width: 132
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 215710c958492f04bb0c1e93dc187a06
+      internalID: -1606730123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_21
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 846
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f484145d3b00f34092f61f80e9b0686
+      internalID: -29139349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_22
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 726
+        width: 126
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e655ea1c07e4d341ae47caf84b71a05
+      internalID: -1775107840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_23
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 846
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23d810ea1e3540b4dada99f738591ac0
+      internalID: 1214808281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_24
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 750
+        width: 132
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8de21d300dcc1b40b5a162dacb18ab4
+      internalID: 909271164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_25
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 744
+        width: 132
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23884c62071ca9e4b9fede436c106b4b
+      internalID: 799516243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 738
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35a22f3098f90e84ba916b9f6adbbeac
+      internalID: 359696143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_27
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 612
+        width: 150
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be9da612d899aa84ab3fe63aaa82dfb9
+      internalID: 998560362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_28
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 744
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50211d31310cac749bc30e3236f4b907
+      internalID: -371864556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_29
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 738
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 487bdc26d55875f42b89e349469ab2ee
+      internalID: -3498913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 718
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cd8ce9fed52bf442945f99b72bd95c7
+      internalID: -69208101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_31
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 582
+        width: 132
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5f27b09d949c3c46859ec058eb946f9
+      internalID: 1331732141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_32
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 690
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cd3e38a4c4198244af824a6cf42b935
+      internalID: -1301991854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_33
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 618
+        width: 132
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4eb6bfb36b313ee4d878edcf3c553bff
+      internalID: -1035070328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_34
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 606
+        width: 138
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b81d3e9deac922f4d846a1ebfc66bec0
+      internalID: -112824849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_35
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 612
+        width: 140
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f09d526758185d142b23ca0964912c80
+      internalID: 159887562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_36
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 570
+        width: 139
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31aa3c12dbae18f45a1c2ed09b5a4328
+      internalID: -146108286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_37
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 582
+        width: 138
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82c28230a44ab4248948be8f5f6ac961
+      internalID: -726953425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_38
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 600
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 164b1a176944c5945801bce33485f6bf
+      internalID: 667453233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_39
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 600
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4364b52446af8045bcb7f1d768f53bf
+      internalID: -2026740203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_40
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 474
+        width: 138
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 679e21f4e70b63f429362bfd64cd626e
+      internalID: -202287700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_41
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 596
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fafc7011e13a81b49b3f313cf66d621c
+      internalID: 67087247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 567
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ea8f81e2f2433f46b022fd7043b022e
+      internalID: 1985999181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_43
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 444
+        width: 138
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c00b16d7b8d37f449bafffd2c5c7dc7
+      internalID: 1897247697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_44
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 564
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fd3d8274fd92f341ab0060dafbd2a62
+      internalID: 492551491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_45
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 444
+        width: 144
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 545386eecf7acda46b1a6286c0b49a8c
+      internalID: 1329769391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_46
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 462
+        width: 132
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 072040f529a51a249a952a8846a4d4b1
+      internalID: -1948464365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_47
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 474
+        width: 126
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cba7ab0a1abd5e499086888ca6628f0
+      internalID: 830164649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_48
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 480
+        width: 140
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67c7b9133bad3404ab6f4ea5571e46e4
+      internalID: 1042050370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_49
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 414
+        width: 132
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4842dd73be03d0746838f58c095b3460
+      internalID: -709255231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_50
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 498
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d32b4e5a5fd0e9d4b91d7069dc53bc08
+      internalID: -78536970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_51
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 468
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 823a3f6bd3420b54eb6397fce21e6552
+      internalID: -1479609363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_52
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 474
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dbe7d12f0b82f1409f62035bad7e36b
+      internalID: 302588428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_53
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 420
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f548ef5d7f68d84fb9d0f500bdd15e7
+      internalID: -742831742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_54
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 438
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fde3dd9de7266a43adaf67172a90fc2
+      internalID: -1741517276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_55
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 315
+        width: 148
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e50f64e5eb4e1d34e8be70a5bab9e58c
+      internalID: 1747813173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_56
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 324
+        width: 139
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84026d51ac0c3a94aa5eb04e4e49892c
+      internalID: 1868889076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_57
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 438
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbc9685577a46c54e991f431bc3d2135
+      internalID: 179261347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_58
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 336
+        width: 150
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0fa3a21b41c8de4d82f267a0af6f9bc
+      internalID: -69706709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_59
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 348
+        width: 126
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f9927c45e92932438ccc3b4b44ec45d
+      internalID: 490711143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 420
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 505ce6911d35e724d9346623298cd8df
+      internalID: -1228073989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_61
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 294
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4efe34be73291d34599bbbf7acdabd3e
+      internalID: -576885792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_62
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 294
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 355a311642c725d4e93c70f4a5dcde3a
+      internalID: -1622640497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_63
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 271
+        width: 114
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dde5956a00140dc49ad98c9bd59c211d
+      internalID: -287015295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_64
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 306
+        width: 66
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13da73bf4027da84aaad40c9451f1290
+      internalID: 1878412951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_65
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 324
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc8e1fb0acea1d84ca7ae0cbbbd51783
+      internalID: -66753922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_66
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 324
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7eea3f60d4837946b7bbfb5d0551aad
+      internalID: 343778076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_67
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 195
+        width: 126
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e23a4d9ca68e6a442a9c9c1f6acc6b57
+      internalID: -1858851984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_68
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 330
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34b62069e5038ad4eb92c3dfd2ca5396
+      internalID: 1560904242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_69
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 150
+        width: 138
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49211e2b7070adc48815d11e1eb671f8
+      internalID: 1136337538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_70
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 276
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7abc29b20a573e14781716dba5d01c59
+      internalID: -1599588638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_71
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 150
+        width: 141
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: baa5d7385e32dbf4f993e17e0f17416f
+      internalID: -461787319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_72
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 174
+        width: 127
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5734725fa1134c4eab318b21178888b
+      internalID: -1668471061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_73
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 180
+        width: 138
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67d1c569fb9cd7241921603dd19c28cc
+      internalID: 1521076145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_74
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 198
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d69335f78f47d54c9d8c428526d827f
+      internalID: -1494467373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_75
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 270
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65a09a61e0987934f8eb22c05838dcdf
+      internalID: 1791627542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_76
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 264
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b92c44205675bbd4f8c7d44426a1ce5f
+      internalID: 714771899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_77
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 265
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24835d2ac9f4c6941b146546c6ba1d3b
+      internalID: -481915297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_78
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 204
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d719989d050353a4283e03a1da0e3cb6
+      internalID: -611298138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_79
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 186
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dbb4e89951f5c944b96c406d9667968
+      internalID: -402009228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_80
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 150
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5c2a60b132cedf40bc0bd374a20b55c
+      internalID: 1552806922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_81
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 44
+        width: 144
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4066101445251634c808a1ae00236af9
+      internalID: -1052822660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_82
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 44
+        width: 132
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77ac272c3cb47e34e94154a2c756b9ed
+      internalID: 974950082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_83
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 174
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8aa770eb70a3ec439d1f3994707a876
+      internalID: -1086039606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_84
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 168
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 280843f6acbd1e746b247ca928d2b435
+      internalID: -1861388052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_85
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 132
+        width: 53
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 749a913fde668294bab3f8daec4cd684
+      internalID: 670625695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_86
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 162
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0d3e4b743847914ba6284493ed73f61
+      internalID: 250474226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_87
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 150
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b29604b974a1984a9e0cb1afe3d7286
+      internalID: -561650203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_88
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 36
+        width: 120
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15c7618b42eb5d041b698c6384354e3a
+      internalID: -1836685812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_89
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 120
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a180ecab468d964894b81059382e028
+      internalID: -778598401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_90
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1
+        width: 132
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 211fe01458006a74392ec031c9ccbdc8
+      internalID: 2064274028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_91
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 18
+        width: 120
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4809612218084e64dbec26ebf9e87bb8
+      internalID: -1227585661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_92
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 0
+        width: 132
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 648f9adbb5fe38c41ab5c7fca0a92191
+      internalID: -303336390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_93
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 96
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b186729942b257478b4e1a4a91fa991
+      internalID: 393619552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_94
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 36
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c746e4f0e7bdbe84f843ba9ccedcc75c
+      internalID: -503015891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_95
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 36
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a936f3f71513c44282ebbfdd6c10e67
+      internalID: 44700551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_96
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 42
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e32f0b9a1bbe6a418f5ec5cf34c6f7f
+      internalID: 1945727988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_97
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 18
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5397b280fe2f854d9e78a656f146c65
+      internalID: 58585867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_98
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 18
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e3f69535f6adbe45951b6c5f29150c4
+      internalID: -201012367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_99
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 30
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01616cc4f7d03a94bb489c09b9c682b7
+      internalID: 332053603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_100
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54cae9b6afa448c40aff72f66dc474ed
+      internalID: 937131845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_101
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 0
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4259ea191e727404090476b96f669489
+      internalID: -118404005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_102
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 12
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0dafd016acab614691552f61e1d6d35
+      internalID: 1025725039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_103
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 12
+        width: 18
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ed8fab2fbd42094485c4baa3e8ed714
+      internalID: -432836145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Elixir_Water_104
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 6
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13c1e83989586ab4a872e4ecce458e74
+      internalID: -82535613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Atlas_Z_Fx_Seet_Elixir_Water_0: 119810421
+      Atlas_Z_Fx_Seet_Elixir_Water_1: -1942125296
+      Atlas_Z_Fx_Seet_Elixir_Water_10: -705685681
+      Atlas_Z_Fx_Seet_Elixir_Water_100: 937131845
+      Atlas_Z_Fx_Seet_Elixir_Water_101: -118404005
+      Atlas_Z_Fx_Seet_Elixir_Water_102: 1025725039
+      Atlas_Z_Fx_Seet_Elixir_Water_103: -432836145
+      Atlas_Z_Fx_Seet_Elixir_Water_104: -82535613
+      Atlas_Z_Fx_Seet_Elixir_Water_11: -1380793709
+      Atlas_Z_Fx_Seet_Elixir_Water_12: 536053159
+      Atlas_Z_Fx_Seet_Elixir_Water_13: -1861397232
+      Atlas_Z_Fx_Seet_Elixir_Water_14: 2035301444
+      Atlas_Z_Fx_Seet_Elixir_Water_15: -274595025
+      Atlas_Z_Fx_Seet_Elixir_Water_16: -1214738794
+      Atlas_Z_Fx_Seet_Elixir_Water_17: -630735253
+      Atlas_Z_Fx_Seet_Elixir_Water_18: -2034547379
+      Atlas_Z_Fx_Seet_Elixir_Water_19: 836119874
+      Atlas_Z_Fx_Seet_Elixir_Water_2: 1907549298
+      Atlas_Z_Fx_Seet_Elixir_Water_20: -1606730123
+      Atlas_Z_Fx_Seet_Elixir_Water_21: -29139349
+      Atlas_Z_Fx_Seet_Elixir_Water_22: -1775107840
+      Atlas_Z_Fx_Seet_Elixir_Water_23: 1214808281
+      Atlas_Z_Fx_Seet_Elixir_Water_24: 909271164
+      Atlas_Z_Fx_Seet_Elixir_Water_25: 799516243
+      Atlas_Z_Fx_Seet_Elixir_Water_26: 359696143
+      Atlas_Z_Fx_Seet_Elixir_Water_27: 998560362
+      Atlas_Z_Fx_Seet_Elixir_Water_28: -371864556
+      Atlas_Z_Fx_Seet_Elixir_Water_29: -3498913
+      Atlas_Z_Fx_Seet_Elixir_Water_3: -1889041813
+      Atlas_Z_Fx_Seet_Elixir_Water_30: -69208101
+      Atlas_Z_Fx_Seet_Elixir_Water_31: 1331732141
+      Atlas_Z_Fx_Seet_Elixir_Water_32: -1301991854
+      Atlas_Z_Fx_Seet_Elixir_Water_33: -1035070328
+      Atlas_Z_Fx_Seet_Elixir_Water_34: -112824849
+      Atlas_Z_Fx_Seet_Elixir_Water_35: 159887562
+      Atlas_Z_Fx_Seet_Elixir_Water_36: -146108286
+      Atlas_Z_Fx_Seet_Elixir_Water_37: -726953425
+      Atlas_Z_Fx_Seet_Elixir_Water_38: 667453233
+      Atlas_Z_Fx_Seet_Elixir_Water_39: -2026740203
+      Atlas_Z_Fx_Seet_Elixir_Water_4: 1785431296
+      Atlas_Z_Fx_Seet_Elixir_Water_40: -202287700
+      Atlas_Z_Fx_Seet_Elixir_Water_41: 67087247
+      Atlas_Z_Fx_Seet_Elixir_Water_42: 1985999181
+      Atlas_Z_Fx_Seet_Elixir_Water_43: 1897247697
+      Atlas_Z_Fx_Seet_Elixir_Water_44: 492551491
+      Atlas_Z_Fx_Seet_Elixir_Water_45: 1329769391
+      Atlas_Z_Fx_Seet_Elixir_Water_46: -1948464365
+      Atlas_Z_Fx_Seet_Elixir_Water_47: 830164649
+      Atlas_Z_Fx_Seet_Elixir_Water_48: 1042050370
+      Atlas_Z_Fx_Seet_Elixir_Water_49: -709255231
+      Atlas_Z_Fx_Seet_Elixir_Water_5: -1003227281
+      Atlas_Z_Fx_Seet_Elixir_Water_50: -78536970
+      Atlas_Z_Fx_Seet_Elixir_Water_51: -1479609363
+      Atlas_Z_Fx_Seet_Elixir_Water_52: 302588428
+      Atlas_Z_Fx_Seet_Elixir_Water_53: -742831742
+      Atlas_Z_Fx_Seet_Elixir_Water_54: -1741517276
+      Atlas_Z_Fx_Seet_Elixir_Water_55: 1747813173
+      Atlas_Z_Fx_Seet_Elixir_Water_56: 1868889076
+      Atlas_Z_Fx_Seet_Elixir_Water_57: 179261347
+      Atlas_Z_Fx_Seet_Elixir_Water_58: -69706709
+      Atlas_Z_Fx_Seet_Elixir_Water_59: 490711143
+      Atlas_Z_Fx_Seet_Elixir_Water_6: 577033574
+      Atlas_Z_Fx_Seet_Elixir_Water_60: -1228073989
+      Atlas_Z_Fx_Seet_Elixir_Water_61: -576885792
+      Atlas_Z_Fx_Seet_Elixir_Water_62: -1622640497
+      Atlas_Z_Fx_Seet_Elixir_Water_63: -287015295
+      Atlas_Z_Fx_Seet_Elixir_Water_64: 1878412951
+      Atlas_Z_Fx_Seet_Elixir_Water_65: -66753922
+      Atlas_Z_Fx_Seet_Elixir_Water_66: 343778076
+      Atlas_Z_Fx_Seet_Elixir_Water_67: -1858851984
+      Atlas_Z_Fx_Seet_Elixir_Water_68: 1560904242
+      Atlas_Z_Fx_Seet_Elixir_Water_69: 1136337538
+      Atlas_Z_Fx_Seet_Elixir_Water_7: 1682901170
+      Atlas_Z_Fx_Seet_Elixir_Water_70: -1599588638
+      Atlas_Z_Fx_Seet_Elixir_Water_71: -461787319
+      Atlas_Z_Fx_Seet_Elixir_Water_72: -1668471061
+      Atlas_Z_Fx_Seet_Elixir_Water_73: 1521076145
+      Atlas_Z_Fx_Seet_Elixir_Water_74: -1494467373
+      Atlas_Z_Fx_Seet_Elixir_Water_75: 1791627542
+      Atlas_Z_Fx_Seet_Elixir_Water_76: 714771899
+      Atlas_Z_Fx_Seet_Elixir_Water_77: -481915297
+      Atlas_Z_Fx_Seet_Elixir_Water_78: -611298138
+      Atlas_Z_Fx_Seet_Elixir_Water_79: -402009228
+      Atlas_Z_Fx_Seet_Elixir_Water_8: -1071146882
+      Atlas_Z_Fx_Seet_Elixir_Water_80: 1552806922
+      Atlas_Z_Fx_Seet_Elixir_Water_81: -1052822660
+      Atlas_Z_Fx_Seet_Elixir_Water_82: 974950082
+      Atlas_Z_Fx_Seet_Elixir_Water_83: -1086039606
+      Atlas_Z_Fx_Seet_Elixir_Water_84: -1861388052
+      Atlas_Z_Fx_Seet_Elixir_Water_85: 670625695
+      Atlas_Z_Fx_Seet_Elixir_Water_86: 250474226
+      Atlas_Z_Fx_Seet_Elixir_Water_87: -561650203
+      Atlas_Z_Fx_Seet_Elixir_Water_88: -1836685812
+      Atlas_Z_Fx_Seet_Elixir_Water_89: -778598401
+      Atlas_Z_Fx_Seet_Elixir_Water_9: -298830352
+      Atlas_Z_Fx_Seet_Elixir_Water_90: 2064274028
+      Atlas_Z_Fx_Seet_Elixir_Water_91: -1227585661
+      Atlas_Z_Fx_Seet_Elixir_Water_92: -303336390
+      Atlas_Z_Fx_Seet_Elixir_Water_93: 393619552
+      Atlas_Z_Fx_Seet_Elixir_Water_94: -503015891
+      Atlas_Z_Fx_Seet_Elixir_Water_95: 44700551
+      Atlas_Z_Fx_Seet_Elixir_Water_96: 1945727988
+      Atlas_Z_Fx_Seet_Elixir_Water_97: 58585867
+      Atlas_Z_Fx_Seet_Elixir_Water_98: -201012367
+      Atlas_Z_Fx_Seet_Elixir_Water_99: 332053603
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

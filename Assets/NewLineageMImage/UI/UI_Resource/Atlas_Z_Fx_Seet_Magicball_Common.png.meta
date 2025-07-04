@@ -1,0 +1,1438 @@
+fileFormatVersion: 2
+guid: 4f28141ec94a0cc43b76cecca714e8a5
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 898
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6300f6959d299fb43958000c69f2defd
+      internalID: 1070677150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 898
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c23a28acb256a54cbbae03c8b069167
+      internalID: 2133216035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_2
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 898
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a5a68c2ab7f8d648a58a53a1b872271
+      internalID: 1624315577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_3
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 898
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1648c721df934ec4a956aba87f5ad808
+      internalID: -1875749451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_4
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 898
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ef97059434ec504eb08db526bcc9b53
+      internalID: -202186039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_5
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 898
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a746184aa3f5134b92c5d0bf67bad3b
+      internalID: -2104291039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_6
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 898
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 095c9997de5af1442b3769e08191ffbb
+      internalID: -1380433097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_7
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 898
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e06948ca46f28d409e0fdc27a9e9988
+      internalID: -1536557703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_8
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 772
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cc43f339d74d6e4bac99f5b30883106
+      internalID: 1102578474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_9
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 772
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd89fe4b04d1b814a91d47a0f299c621
+      internalID: 292703105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_10
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 772
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cca0f4c185784144c84f4290a2d459dd
+      internalID: -659030670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_11
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 772
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 189ab0fe615b03c408b6dd9ea6fd0b10
+      internalID: -1773454791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_12
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 772
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f35513c97c4388f4795c6994051eded2
+      internalID: -320321785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_13
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 772
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c123d60ef3ed8a14db5f2dfab5071a16
+      internalID: 1779798489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_14
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 772
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64a87c5daf0fbcf40b3bfd139e0fe60a
+      internalID: -133761875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_15
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 772
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c85ac86a003e0141b53354cc43b06b3
+      internalID: 693871854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_16
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 646
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 423488a3e57147944b46b5754f641e12
+      internalID: 1913928650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_17
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 646
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31bfdc6d2eba73c4f9bdf9a8f0fd6303
+      internalID: 1412017721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_18
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 646
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfa32aecd5384b94b900abe19fab4f19
+      internalID: -1692400486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_19
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 646
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2406b3ade69a1fb4f91bbceea5cb5371
+      internalID: 552274213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_20
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 646
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f87346f9f126d6b48b30889c71e35b6d
+      internalID: 51369875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_21
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 646
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed6bd1b358ba908438c7344aac00b61f
+      internalID: -60202914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_22
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 646
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5448949ca2f3ac5449452c73af299048
+      internalID: 1215302533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_23
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 646
+        width: 140
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c345b92ee353f443bb1e9db77eaaa86
+      internalID: 1707243129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_24
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 520
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c473ddb7309ccc42a6395b7e31eddab
+      internalID: 1771029432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_25
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 520
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d248918d0557064da16b36657e655e2
+      internalID: 114463665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_26
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 520
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0d0fc676cacc7743899c306ce715fae
+      internalID: -1262739279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_27
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 520
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b7e71d044471a0469ac882ffaa26f7c
+      internalID: 209368315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_28
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 520
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21daba068d8baa142b5f8ca63f6d43f1
+      internalID: 1556063275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_29
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 520
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc777139274bcf847b65ad8cfccd9cfc
+      internalID: 598021383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_30
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 520
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d12d120c149e324385c4b17bb8a66e1
+      internalID: 1789613959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_31
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 520
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffab23ecf80c07e4b99c88f759f519ee
+      internalID: 893795198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_32
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 394
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7c1d32c7f9cd5c4da7594f276bfb61d
+      internalID: -1197872307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_33
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 394
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e340d36474515444ca6315fbb85e7d88
+      internalID: -241116730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_34
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 394
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c201780c0af6cc4fa10c160171edd23
+      internalID: -2048463163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_35
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 394
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9045af92baaeb0d4eb055c1db8c462d5
+      internalID: -103008621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_36
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 394
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a10ba15ecb91c5746ae0e72745b65010
+      internalID: -717149276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_37
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 394
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf4306258fb0f834b8726665e9faa387
+      internalID: 1107649102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_38
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 394
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e3765021b9d44e40a962bf93e783fe6
+      internalID: 1818274222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_39
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 394
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb8907c33a9aa76419ee94496e8f3a0e
+      internalID: -905957130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_40
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 268
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 226ebcb1abc589c4e9b9bb8b80185840
+      internalID: -554692850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_41
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 268
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b15041420df4b14a9249f8802843707
+      internalID: 1931864136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_42
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 268
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66d8e28394156fc4686ad1f659a4edd7
+      internalID: -1231784180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_43
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 268
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8ac1fb4f71096347a94fb4db6cfc26e
+      internalID: 1685151428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_44
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 268
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67cdd61b2d95ae44a90fe7bef54fb4c0
+      internalID: 933588017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_45
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 268
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e4ab80c369871e478d189812d3ea808
+      internalID: -870393417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_46
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 268
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d698ee8998d904409d6f94ce54ebfa8
+      internalID: 1203505158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_47
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 142
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73bba7c7cf936a74389641cdc921982b
+      internalID: -715208140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_48
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 142
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca8a6e3b6f880ab4a9e8948242acac66
+      internalID: 1788575836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_49
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 142
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a94a16103decba4a99a63aca5369179
+      internalID: -1771923065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_50
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 142
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82e8c438ca6666c4aa8ebdde47dcd1bc
+      internalID: 503006354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_51
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 142
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64c003b9ce42b3e42a7b6a0c68783d97
+      internalID: 1801329662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_52
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 142
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebd5b9569242dde489abc4098e717f64
+      internalID: -472355593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_53
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 16
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7925b926dca4264ca35fd3f05321284
+      internalID: 1889954549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_54
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 16
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79ad9d6ec76a7f645829ce66602b362e
+      internalID: -2047533424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_55
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 16
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21c960338cde952488699987a1559e3a
+      internalID: -768436080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_56
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 16
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 903e5889ecbc07741bb91bfdc30026ba
+      internalID: -314183606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_57
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 16
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6eccdf6b7e5ca37479989cbfa26fdc89
+      internalID: -897184752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Magicball_Common_58
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 16
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0122412635398c346b339e7cb1801638
+      internalID: -1925773370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Atlas_Z_Fx_Seet_Magicball_Common_0: 1070677150
+      Atlas_Z_Fx_Seet_Magicball_Common_1: 2133216035
+      Atlas_Z_Fx_Seet_Magicball_Common_10: -659030670
+      Atlas_Z_Fx_Seet_Magicball_Common_11: -1773454791
+      Atlas_Z_Fx_Seet_Magicball_Common_12: -320321785
+      Atlas_Z_Fx_Seet_Magicball_Common_13: 1779798489
+      Atlas_Z_Fx_Seet_Magicball_Common_14: -133761875
+      Atlas_Z_Fx_Seet_Magicball_Common_15: 693871854
+      Atlas_Z_Fx_Seet_Magicball_Common_16: 1913928650
+      Atlas_Z_Fx_Seet_Magicball_Common_17: 1412017721
+      Atlas_Z_Fx_Seet_Magicball_Common_18: -1692400486
+      Atlas_Z_Fx_Seet_Magicball_Common_19: 552274213
+      Atlas_Z_Fx_Seet_Magicball_Common_2: 1624315577
+      Atlas_Z_Fx_Seet_Magicball_Common_20: 51369875
+      Atlas_Z_Fx_Seet_Magicball_Common_21: -60202914
+      Atlas_Z_Fx_Seet_Magicball_Common_22: 1215302533
+      Atlas_Z_Fx_Seet_Magicball_Common_23: 1707243129
+      Atlas_Z_Fx_Seet_Magicball_Common_24: 1771029432
+      Atlas_Z_Fx_Seet_Magicball_Common_25: 114463665
+      Atlas_Z_Fx_Seet_Magicball_Common_26: -1262739279
+      Atlas_Z_Fx_Seet_Magicball_Common_27: 209368315
+      Atlas_Z_Fx_Seet_Magicball_Common_28: 1556063275
+      Atlas_Z_Fx_Seet_Magicball_Common_29: 598021383
+      Atlas_Z_Fx_Seet_Magicball_Common_3: -1875749451
+      Atlas_Z_Fx_Seet_Magicball_Common_30: 1789613959
+      Atlas_Z_Fx_Seet_Magicball_Common_31: 893795198
+      Atlas_Z_Fx_Seet_Magicball_Common_32: -1197872307
+      Atlas_Z_Fx_Seet_Magicball_Common_33: -241116730
+      Atlas_Z_Fx_Seet_Magicball_Common_34: -2048463163
+      Atlas_Z_Fx_Seet_Magicball_Common_35: -103008621
+      Atlas_Z_Fx_Seet_Magicball_Common_36: -717149276
+      Atlas_Z_Fx_Seet_Magicball_Common_37: 1107649102
+      Atlas_Z_Fx_Seet_Magicball_Common_38: 1818274222
+      Atlas_Z_Fx_Seet_Magicball_Common_39: -905957130
+      Atlas_Z_Fx_Seet_Magicball_Common_4: -202186039
+      Atlas_Z_Fx_Seet_Magicball_Common_40: -554692850
+      Atlas_Z_Fx_Seet_Magicball_Common_41: 1931864136
+      Atlas_Z_Fx_Seet_Magicball_Common_42: -1231784180
+      Atlas_Z_Fx_Seet_Magicball_Common_43: 1685151428
+      Atlas_Z_Fx_Seet_Magicball_Common_44: 933588017
+      Atlas_Z_Fx_Seet_Magicball_Common_45: -870393417
+      Atlas_Z_Fx_Seet_Magicball_Common_46: 1203505158
+      Atlas_Z_Fx_Seet_Magicball_Common_47: -715208140
+      Atlas_Z_Fx_Seet_Magicball_Common_48: 1788575836
+      Atlas_Z_Fx_Seet_Magicball_Common_49: -1771923065
+      Atlas_Z_Fx_Seet_Magicball_Common_5: -2104291039
+      Atlas_Z_Fx_Seet_Magicball_Common_50: 503006354
+      Atlas_Z_Fx_Seet_Magicball_Common_51: 1801329662
+      Atlas_Z_Fx_Seet_Magicball_Common_52: -472355593
+      Atlas_Z_Fx_Seet_Magicball_Common_53: 1889954549
+      Atlas_Z_Fx_Seet_Magicball_Common_54: -2047533424
+      Atlas_Z_Fx_Seet_Magicball_Common_55: -768436080
+      Atlas_Z_Fx_Seet_Magicball_Common_56: -314183606
+      Atlas_Z_Fx_Seet_Magicball_Common_57: -897184752
+      Atlas_Z_Fx_Seet_Magicball_Common_58: -1925773370
+      Atlas_Z_Fx_Seet_Magicball_Common_6: -1380433097
+      Atlas_Z_Fx_Seet_Magicball_Common_7: -1536557703
+      Atlas_Z_Fx_Seet_Magicball_Common_8: 1102578474
+      Atlas_Z_Fx_Seet_Magicball_Common_9: 292703105
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

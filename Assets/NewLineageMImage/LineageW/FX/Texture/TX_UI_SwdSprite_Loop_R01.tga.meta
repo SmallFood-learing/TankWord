@@ -1,0 +1,668 @@
+fileFormatVersion: 2
+guid: 4d2fbd9959f7cc642ba2cad62b909856
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TX_UI_SwdSprite_Loop_R01_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 426.66666
+        width: 128
+        height: 85.333336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9e9bca6864e0e343bb0c3329b83779b
+      internalID: 1130246053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_UI_SwdSprite_Loop_R01_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 426.66666
+        width: 128
+        height: 85.333336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b46dca0b8b95994b9ba9d62269a2cfb
+      internalID: 75129014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_UI_SwdSprite_Loop_R01_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 426.66666
+        width: 128
+        height: 85.333336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fee84b4107385f043826071de7e5ed7a
+      internalID: -24132262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_UI_SwdSprite_Loop_R01_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 426.66666
+        width: 128
+        height: 85.333336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65a3cfe07508f7542b40b87c5cb25fcb
+      internalID: -1751387682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_UI_SwdSprite_Loop_R01_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 341.66666
+        width: 128
+        height: 85.333336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af10e0647b6a55246b378277eccf26b9
+      internalID: -1810331067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_UI_SwdSprite_Loop_R01_5
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 341.66666
+        width: 128
+        height: 85.333336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 063332660919aba479e8afef2ce04cad
+      internalID: 1632802745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_UI_SwdSprite_Loop_R01_6
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 341.66666
+        width: 128
+        height: 85.333336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd3a36972de12714ca69d3a36ace889a
+      internalID: -1106041305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_UI_SwdSprite_Loop_R01_7
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 341.66666
+        width: 128
+        height: 85.333336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a7a068c1200d874588539ce1642f785
+      internalID: -1105482961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_UI_SwdSprite_Loop_R01_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256.66666
+        width: 128
+        height: 85.333336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67b7edac4e836cd458e20b59fafd0b4e
+      internalID: 336551876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_UI_SwdSprite_Loop_R01_9
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256.66666
+        width: 128
+        height: 85.333336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 870d76f2beda6604da838c343ef2a97c
+      internalID: 1054434257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_UI_SwdSprite_Loop_R01_10
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256.66666
+        width: 128
+        height: 85.333336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81ee8896fbe6afe45befb4b3c287fe21
+      internalID: -1249942214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_UI_SwdSprite_Loop_R01_11
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256.66666
+        width: 128
+        height: 85.333336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 198df69d718c5f74283ccf358f092ab7
+      internalID: 1225653048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_UI_SwdSprite_Loop_R01_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 171.66666
+        width: 128
+        height: 85.333336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcd0c930ec3b76f468f47bc20986fb6c
+      internalID: 340541343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_UI_SwdSprite_Loop_R01_13
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 171.66666
+        width: 128
+        height: 85.333336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75536a9b5a3172a44ad704b3027b9487
+      internalID: -1929491702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_UI_SwdSprite_Loop_R01_14
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 171.66666
+        width: 128
+        height: 85.333336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3196e0441b7ef9f4a9a9912f87ce16b5
+      internalID: 1074939900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_UI_SwdSprite_Loop_R01_15
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 171.66666
+        width: 128
+        height: 85.333336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a3b5f1588b09f044aeb1837495ca76b
+      internalID: -957786200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_UI_SwdSprite_Loop_R01_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 86.666664
+        width: 128
+        height: 85.333336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bad20fcc7fdaefd4caaa5dadca0bf234
+      internalID: 486818280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_UI_SwdSprite_Loop_R01_17
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 86.666664
+        width: 128
+        height: 85.333336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a878c62398d7fc24e9f11abb98e8557a
+      internalID: 999381204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_UI_SwdSprite_Loop_R01_18
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 86.666664
+        width: 128
+        height: 85.333336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9939a32d9a9f95a4db6d88f9af049b08
+      internalID: 403641399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_UI_SwdSprite_Loop_R01_19
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 86.666664
+        width: 128
+        height: 85.333336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c1aaab3f92b2034fa1050adc23bd38e
+      internalID: 471225221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_UI_SwdSprite_Loop_R01_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1.6666641
+        width: 128
+        height: 85.333336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ebfe3a659bf31d49b63828f8b73891a
+      internalID: 1953650972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_UI_SwdSprite_Loop_R01_21
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1.6666641
+        width: 128
+        height: 85.333336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a285169c7dfe8b44adc0c82c82a28ae
+      internalID: -1045271703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_UI_SwdSprite_Loop_R01_22
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1.6666641
+        width: 128
+        height: 85.333336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c903c6c31f119364b982b920c56cbc86
+      internalID: -634831450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_UI_SwdSprite_Loop_R01_23
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1.6666641
+        width: 128
+        height: 85.333336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c0b16fdf095d654b86241dd87b6a7a8
+      internalID: -1417793430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      TX_UI_SwdSprite_Loop_R01_0: 1130246053
+      TX_UI_SwdSprite_Loop_R01_1: 75129014
+      TX_UI_SwdSprite_Loop_R01_10: -1249942214
+      TX_UI_SwdSprite_Loop_R01_11: 1225653048
+      TX_UI_SwdSprite_Loop_R01_12: 340541343
+      TX_UI_SwdSprite_Loop_R01_13: -1929491702
+      TX_UI_SwdSprite_Loop_R01_14: 1074939900
+      TX_UI_SwdSprite_Loop_R01_15: -957786200
+      TX_UI_SwdSprite_Loop_R01_16: 486818280
+      TX_UI_SwdSprite_Loop_R01_17: 999381204
+      TX_UI_SwdSprite_Loop_R01_18: 403641399
+      TX_UI_SwdSprite_Loop_R01_19: 471225221
+      TX_UI_SwdSprite_Loop_R01_2: -24132262
+      TX_UI_SwdSprite_Loop_R01_20: 1953650972
+      TX_UI_SwdSprite_Loop_R01_21: -1045271703
+      TX_UI_SwdSprite_Loop_R01_22: -634831450
+      TX_UI_SwdSprite_Loop_R01_23: -1417793430
+      TX_UI_SwdSprite_Loop_R01_3: -1751387682
+      TX_UI_SwdSprite_Loop_R01_4: -1810331067
+      TX_UI_SwdSprite_Loop_R01_5: 1632802745
+      TX_UI_SwdSprite_Loop_R01_6: -1106041305
+      TX_UI_SwdSprite_Loop_R01_7: -1105482961
+      TX_UI_SwdSprite_Loop_R01_8: 336551876
+      TX_UI_SwdSprite_Loop_R01_9: 1054434257
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1856 @@
+fileFormatVersion: 2
+guid: e0a98bfd9bc589342851c437a5351f18
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1744
+        width: 302
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1dc455a42467434897cb3c2a8e047a9
+      internalID: -1222161158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_1
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 1744
+        width: 302
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07b17a348c49f1243bfc23d83887d390
+      internalID: 1442699948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_2
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 1744
+        width: 302
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d9ad451605b14b4791eda5946d89f13
+      internalID: -1917863896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_3
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 1844
+        width: 202
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f337f4bd78b5f2146b2fe3f1b01e78ce
+      internalID: 698097121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_4
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 1844
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d4600aed31687e40ba5f26b51c3429b
+      internalID: -62838819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_5
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 1844
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc38c94f895c78c478e6ba2856963dc3
+      internalID: -78658793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_6
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 1844
+        width: 202
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49d479fedab6f064f9def2b32eae6496
+      internalID: -1513123232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_7
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1440
+        width: 302
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8e42b5784e05b9428ed35624eac493f
+      internalID: 2098828400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_8
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 1440
+        width: 302
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1deeb7117bff29443a3bdf5750b7f071
+      internalID: -227517560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_9
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 1440
+        width: 302
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19f0b120656d8ae4db464750a2185263
+      internalID: 1294960800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_10
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 1640
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4182f5390b8c0764f95b32a1472a6707
+      internalID: -141965685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_11
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 1640
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70d1b19c9601b6e46906842006db1f2d
+      internalID: -1698964084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_12
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 1640
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ea75e83963241e4fb1a1526bbbbaac1
+      internalID: -1837597549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_13
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 1640
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68360003789947f4d8b9bad8cb56809c
+      internalID: -650664476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_14
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1136
+        width: 302
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d54bf12ed6dca446a9180eb9f744d0e
+      internalID: 1632792756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_15
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 1136
+        width: 302
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8606523acef2be4c86b04f13c8cc2f8
+      internalID: 1657220247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_16
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 1136
+        width: 302
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a17cbb290fd247459e2c638d3de2cc8
+      internalID: 1609050682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_17
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 1436
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf142fd15f6bb654a8bf060668b18e16
+      internalID: 657266469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_18
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 1436
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16991cf4b48c4cd4ca4dd098e93fc881
+      internalID: -1478495036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_19
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 1436
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a951b5873ef9b04897ae738ebb8e864
+      internalID: 377685649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_20
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 1436
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b14c6f214bdef942b8320851ebb62fe
+      internalID: 2098493775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_21
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 1232
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18706b1597394de4491667a9b8a74958
+      internalID: 736460091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_22
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 1232
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8af679b8680a2b448b1bb1fdd3c35fe9
+      internalID: -1295622517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_23
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 1232
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a15390a422cf0a6459f06d0c505d207c
+      internalID: 911446884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_24
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 1232
+        width: 238
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 216c3b2a78295b444b9c122554a30fbf
+      internalID: -221534116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_25
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 832
+        width: 302
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 679c740315abfe84da8b67a1a3a2d773
+      internalID: -476255924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_26
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 832
+        width: 302
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08fd820e3c651f64eaff7f2f44f2a56a
+      internalID: 1605414257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_27
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 832
+        width: 302
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d82a0dbf919913f46a643af1ef1740db
+      internalID: 1483901344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_28
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 1028
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4ad5f6bf8ee2954ea871a586b4b741b
+      internalID: 586485686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_29
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 1028
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cadfd23c03f968241876422687d39bb2
+      internalID: -1427509247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_30
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 1028
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61b3309af32f5ea4faf3d05fb6b380d7
+      internalID: 1065427441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_31
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 1028
+        width: 238
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1dc8e3d63cb8dbd49acb06b13c971163
+      internalID: -511752096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_32
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 1002
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 874ccc8bc81db2b4fa2bebe2488de95d
+      internalID: -1433109461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_33
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 824
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 484381afb9f8b4f4b8adee60815a7510
+      internalID: 963750736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_34
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 824
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83848d066c1d70f478457d64a50b958f
+      internalID: 1493742295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_35
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 824
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd69e180308d2ce4c8991eed3bf5b825
+      internalID: 1718020319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_36
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 824
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98b5f329feac33e4fa65c05956222bc8
+      internalID: 606511292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_37
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 528
+        width: 302
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40d291ee20780784d9fed102fb07cc9b
+      internalID: 1617382136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_38
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 528
+        width: 302
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 582db9ec9ce99c24595948e13f0176d8
+      internalID: -895139286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_39
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 628
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71f231ea4118b2742bdbfc104f93f341
+      internalID: 950654969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_40
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 628
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 400d5ac105077da46ae1a00460c4eefa
+      internalID: -1023364340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_41
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 620
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6793bd787aabb73478d55c5e0e51eeb5
+      internalID: 165101178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_42
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 620
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7da3538c9c023e9489d7836a8857436b
+      internalID: -14997582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_43
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 620
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2c79fadbe214444484f0076a5d3080f
+      internalID: -1264058756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_44
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 620
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64a677c3e573c7644b3b9e78674afcf4
+      internalID: -776970334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_45
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 224
+        width: 302
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4a8ebd9757d66f4dbe6ec0055e81b50
+      internalID: 949017221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_46
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 224
+        width: 302
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c1f7d081ffe5014a99d77dd4d946883
+      internalID: 33541505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_47
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 424
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6930162f46556b48ace4b516c615833
+      internalID: 1557556395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_48
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 424
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95f6ac861bf896a438ee5f30bd2afdd8
+      internalID: -371452128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_49
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 416
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e69c9822f87eb14cb83844f4509a9ba
+      internalID: -619895747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_50
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 416
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f15b6cba103c4d2478880c00c892a42a
+      internalID: -646132859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_51
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 416
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1ede9eb80a4cf342a0e29d1e1bf50ec
+      internalID: -2007915366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_52
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 416
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cac951c4c8314a4da88a85822e68e5a
+      internalID: -1194362406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_53
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 0
+        width: 202
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cc738e45d30fff4d9aa96f84192c7eb
+      internalID: -499219567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_54
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 0
+        width: 202
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd4fae9c0fef74147834b488d3365863
+      internalID: -1011359433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_55
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 0
+        width: 202
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55891f4044cc2ec458dbd1b2b4f5e5dc
+      internalID: 1659647951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_56
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 220
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9afb5415764533a4cb8a954c1049f386
+      internalID: -10909697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_57
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 220
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c2779733a9df9e46abf89b338b94722
+      internalID: 355674095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_58
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 212
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80eb68ff018a8ea499a4f1236debbef5
+      internalID: -1618679589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_59
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 212
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40bb600c63213c84daeb89241d461d4a
+      internalID: 419598106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_60
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 212
+        width: 238
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9321ad3a9daa3ba468f9586b47985db4
+      internalID: -552437002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_61
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 0
+        width: 5
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18d2cb7a23cc36e4887949a791d8ad41
+      internalID: -427619994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_62
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 4
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02c1c14ed19257f4aa9852a9fcd38f02
+      internalID: -1928468392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_63
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 5
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05281f848faad6343bd65d740b0f61c7
+      internalID: -1103481841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_64
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 0
+        width: 5
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6869163dd0a7404491b7fcab513dbde
+      internalID: 879592096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_65
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 0
+        width: 202
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f77185f8f313a04f8b5c38c214087a5
+      internalID: 853979754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_66
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 0
+        width: 5
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4b16f6e9251a5b41b5fc57fa1d326a7
+      internalID: -174843680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_67
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 0
+        width: 5
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34caa17e8848f734ca4ac0fa516c807a
+      internalID: -2104868138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_68
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 0
+        width: 202
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dc16719c7180614dbcb138fc94e75e1
+      internalID: 1499794296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_69
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 0
+        width: 5
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd190ddb838af0b44a1515f26d5d6486
+      internalID: 662393881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_70
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 0
+        width: 4
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa418c0e31ad1194f9b8e58adbadfdc0
+      internalID: 338642782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_71
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 8
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb60bfbcfddf6104ca2b12a5a8aa1ca7
+      internalID: -1824860006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_72
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 8
+        width: 202
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4d8902345baea34db7f3f6b3df5198c
+      internalID: 1477432839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_73
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 0
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44e4fe0fee53d6a45a9e20a7f1082533
+      internalID: -248701548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_74
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 0
+        width: 240
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e957c487259ea04dab6c7f3dd6d46f8
+      internalID: -2134163212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_75
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 0
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d14f36db54ba2547b1085b60f297916
+      internalID: -105112718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_76
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 0
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9bbd419beaf0614a86d0ded9ed6c207
+      internalID: 1244143167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Symbol_77
+      rect:
+        serializedVersion: 2
+        x: 1597
+        y: 0
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6719b3b5d3acce4d928d00d9b78a0fe
+      internalID: 660431038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Atlas_Z_Fx_Seet_Symbol_0: -1222161158
+      Atlas_Z_Fx_Seet_Symbol_1: 1442699948
+      Atlas_Z_Fx_Seet_Symbol_10: -141965685
+      Atlas_Z_Fx_Seet_Symbol_11: -1698964084
+      Atlas_Z_Fx_Seet_Symbol_12: -1837597549
+      Atlas_Z_Fx_Seet_Symbol_13: -650664476
+      Atlas_Z_Fx_Seet_Symbol_14: 1632792756
+      Atlas_Z_Fx_Seet_Symbol_15: 1657220247
+      Atlas_Z_Fx_Seet_Symbol_16: 1609050682
+      Atlas_Z_Fx_Seet_Symbol_17: 657266469
+      Atlas_Z_Fx_Seet_Symbol_18: -1478495036
+      Atlas_Z_Fx_Seet_Symbol_19: 377685649
+      Atlas_Z_Fx_Seet_Symbol_2: -1917863896
+      Atlas_Z_Fx_Seet_Symbol_20: 2098493775
+      Atlas_Z_Fx_Seet_Symbol_21: 736460091
+      Atlas_Z_Fx_Seet_Symbol_22: -1295622517
+      Atlas_Z_Fx_Seet_Symbol_23: 911446884
+      Atlas_Z_Fx_Seet_Symbol_24: -221534116
+      Atlas_Z_Fx_Seet_Symbol_25: -476255924
+      Atlas_Z_Fx_Seet_Symbol_26: 1605414257
+      Atlas_Z_Fx_Seet_Symbol_27: 1483901344
+      Atlas_Z_Fx_Seet_Symbol_28: 586485686
+      Atlas_Z_Fx_Seet_Symbol_29: -1427509247
+      Atlas_Z_Fx_Seet_Symbol_3: 698097121
+      Atlas_Z_Fx_Seet_Symbol_30: 1065427441
+      Atlas_Z_Fx_Seet_Symbol_31: -511752096
+      Atlas_Z_Fx_Seet_Symbol_32: -1433109461
+      Atlas_Z_Fx_Seet_Symbol_33: 963750736
+      Atlas_Z_Fx_Seet_Symbol_34: 1493742295
+      Atlas_Z_Fx_Seet_Symbol_35: 1718020319
+      Atlas_Z_Fx_Seet_Symbol_36: 606511292
+      Atlas_Z_Fx_Seet_Symbol_37: 1617382136
+      Atlas_Z_Fx_Seet_Symbol_38: -895139286
+      Atlas_Z_Fx_Seet_Symbol_39: 950654969
+      Atlas_Z_Fx_Seet_Symbol_4: -62838819
+      Atlas_Z_Fx_Seet_Symbol_40: -1023364340
+      Atlas_Z_Fx_Seet_Symbol_41: 165101178
+      Atlas_Z_Fx_Seet_Symbol_42: -14997582
+      Atlas_Z_Fx_Seet_Symbol_43: -1264058756
+      Atlas_Z_Fx_Seet_Symbol_44: -776970334
+      Atlas_Z_Fx_Seet_Symbol_45: 949017221
+      Atlas_Z_Fx_Seet_Symbol_46: 33541505
+      Atlas_Z_Fx_Seet_Symbol_47: 1557556395
+      Atlas_Z_Fx_Seet_Symbol_48: -371452128
+      Atlas_Z_Fx_Seet_Symbol_49: -619895747
+      Atlas_Z_Fx_Seet_Symbol_5: -78658793
+      Atlas_Z_Fx_Seet_Symbol_50: -646132859
+      Atlas_Z_Fx_Seet_Symbol_51: -2007915366
+      Atlas_Z_Fx_Seet_Symbol_52: -1194362406
+      Atlas_Z_Fx_Seet_Symbol_53: -499219567
+      Atlas_Z_Fx_Seet_Symbol_54: -1011359433
+      Atlas_Z_Fx_Seet_Symbol_55: 1659647951
+      Atlas_Z_Fx_Seet_Symbol_56: -10909697
+      Atlas_Z_Fx_Seet_Symbol_57: 355674095
+      Atlas_Z_Fx_Seet_Symbol_58: -1618679589
+      Atlas_Z_Fx_Seet_Symbol_59: 419598106
+      Atlas_Z_Fx_Seet_Symbol_6: -1513123232
+      Atlas_Z_Fx_Seet_Symbol_60: -552437002
+      Atlas_Z_Fx_Seet_Symbol_61: -427619994
+      Atlas_Z_Fx_Seet_Symbol_62: -1928468392
+      Atlas_Z_Fx_Seet_Symbol_63: -1103481841
+      Atlas_Z_Fx_Seet_Symbol_64: 879592096
+      Atlas_Z_Fx_Seet_Symbol_65: 853979754
+      Atlas_Z_Fx_Seet_Symbol_66: -174843680
+      Atlas_Z_Fx_Seet_Symbol_67: -2104868138
+      Atlas_Z_Fx_Seet_Symbol_68: 1499794296
+      Atlas_Z_Fx_Seet_Symbol_69: 662393881
+      Atlas_Z_Fx_Seet_Symbol_7: 2098828400
+      Atlas_Z_Fx_Seet_Symbol_70: 338642782
+      Atlas_Z_Fx_Seet_Symbol_71: -1824860006
+      Atlas_Z_Fx_Seet_Symbol_72: 1477432839
+      Atlas_Z_Fx_Seet_Symbol_73: -248701548
+      Atlas_Z_Fx_Seet_Symbol_74: -2134163212
+      Atlas_Z_Fx_Seet_Symbol_75: -105112718
+      Atlas_Z_Fx_Seet_Symbol_76: 1244143167
+      Atlas_Z_Fx_Seet_Symbol_77: 660431038
+      Atlas_Z_Fx_Seet_Symbol_8: -227517560
+      Atlas_Z_Fx_Seet_Symbol_9: 1294960800
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

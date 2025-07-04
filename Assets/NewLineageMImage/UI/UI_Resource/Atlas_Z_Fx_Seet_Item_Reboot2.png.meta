@@ -1,0 +1,888 @@
+fileFormatVersion: 2
+guid: bdbbf2e6d66cf4241a341041115c6dde
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 427
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d86f80984b4d2e94194969100117cd74
+      internalID: 459848792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_1
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 427
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0c57fcf0e60ab5499ef2aa894dd52f4
+      internalID: 1538959314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_2
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 427
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6486f8790828581438178a2d7dce7d8d
+      internalID: 185884902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_3
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 427
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f031f8f8acdaf547b4ed37e4cb538cc
+      internalID: -469480754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_4
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 427
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a264eaa59932ab64ab0d27f25b82241a
+      internalID: 1760394420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_5
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 427
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dbc4f99273a9b34698909618cb5b330
+      internalID: 780660693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_6
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 342
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 169b756b9fa40ff47b991818d357252c
+      internalID: -1461683414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_7
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 342
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a79725cd8920e3e4c8030ea4f921d641
+      internalID: -2009358135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_8
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 342
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccd65152ce8279a40a56e85bd647bfc0
+      internalID: 980663421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_9
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 342
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6a0d9152364e524d91723d3e212c1b3
+      internalID: -1899383397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_10
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 342
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96f8fcb284409d74c810742472ad600c
+      internalID: -560385322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_11
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 342
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e172de51d6e950246a9e9403560fe59e
+      internalID: 1589317072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_12
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 257
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a491adf011b86c478df34babea00d60
+      internalID: -306774048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_13
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 257
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d46512dbfde7cde40a911f68af50ef30
+      internalID: 1726218492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_14
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 257
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96c2eb2caedf704468e514096e44d16e
+      internalID: 75404503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_15
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 257
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89a6594fdb3ed9542a4a60dbba926404
+      internalID: -714598612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_16
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 257
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 187a12f540f6a404193931efd7d26ac8
+      internalID: -926351255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_17
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 257
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03c7d251e66a4f84eb41dfa1ff054292
+      internalID: -180877273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_18
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 172
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e4f9b47676952848892c6d978e40cad
+      internalID: 1109168234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_19
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 172
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df07c33870284054dac26dbf5d1461cd
+      internalID: -1359623878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_20
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 172
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53a86be3d3ea6b94a84b2273a0809674
+      internalID: -383133164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_21
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 172
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18d806eb2d9fead4cbf3abf75692a4c9
+      internalID: -1495450810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_22
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 172
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd8d7006470da07428e96328ab0564d8
+      internalID: 132630559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_23
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 172
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebdc772e550964847a07db4e4e94001a
+      internalID: 2127832404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_24
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 87
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1468483bd46ca174cac601f939d6acd0
+      internalID: 377733039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_25
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 87
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93c34c4b47a66d54fa81b5d5ac4fcac3
+      internalID: -1505072256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_26
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 87
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c7425b3d51a75e408db3839fe12bac6
+      internalID: 930067455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_27
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 87
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93280b5b729a4a545a8994a718b62bdd
+      internalID: 1451487218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_28
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 87
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92204d25599db7a4094478d5366f6a79
+      internalID: 1864836403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_29
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 182b9d7f1f6ed6b41a916eddc8d80873
+      internalID: 601836933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_30
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 2
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1b694ce1a3ce954d876226e2c2bfc11
+      internalID: 861642669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_31
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 2
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf769b50fb9668f42b1d94a2ac167c1f
+      internalID: 536163307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_32
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 2
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c723b843c50b72c4dbb44929f90976ed
+      internalID: -1978521962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Item_Reboot2_33
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 2
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89a3f4aa9fbdb8b45a1e4efdaba65081
+      internalID: 917320434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Atlas_Z_Fx_Seet_Item_Reboot2_0: 459848792
+      Atlas_Z_Fx_Seet_Item_Reboot2_1: 1538959314
+      Atlas_Z_Fx_Seet_Item_Reboot2_10: -560385322
+      Atlas_Z_Fx_Seet_Item_Reboot2_11: 1589317072
+      Atlas_Z_Fx_Seet_Item_Reboot2_12: -306774048
+      Atlas_Z_Fx_Seet_Item_Reboot2_13: 1726218492
+      Atlas_Z_Fx_Seet_Item_Reboot2_14: 75404503
+      Atlas_Z_Fx_Seet_Item_Reboot2_15: -714598612
+      Atlas_Z_Fx_Seet_Item_Reboot2_16: -926351255
+      Atlas_Z_Fx_Seet_Item_Reboot2_17: -180877273
+      Atlas_Z_Fx_Seet_Item_Reboot2_18: 1109168234
+      Atlas_Z_Fx_Seet_Item_Reboot2_19: -1359623878
+      Atlas_Z_Fx_Seet_Item_Reboot2_2: 185884902
+      Atlas_Z_Fx_Seet_Item_Reboot2_20: -383133164
+      Atlas_Z_Fx_Seet_Item_Reboot2_21: -1495450810
+      Atlas_Z_Fx_Seet_Item_Reboot2_22: 132630559
+      Atlas_Z_Fx_Seet_Item_Reboot2_23: 2127832404
+      Atlas_Z_Fx_Seet_Item_Reboot2_24: 377733039
+      Atlas_Z_Fx_Seet_Item_Reboot2_25: -1505072256
+      Atlas_Z_Fx_Seet_Item_Reboot2_26: 930067455
+      Atlas_Z_Fx_Seet_Item_Reboot2_27: 1451487218
+      Atlas_Z_Fx_Seet_Item_Reboot2_28: 1864836403
+      Atlas_Z_Fx_Seet_Item_Reboot2_29: 601836933
+      Atlas_Z_Fx_Seet_Item_Reboot2_3: -469480754
+      Atlas_Z_Fx_Seet_Item_Reboot2_30: 861642669
+      Atlas_Z_Fx_Seet_Item_Reboot2_31: 536163307
+      Atlas_Z_Fx_Seet_Item_Reboot2_32: -1978521962
+      Atlas_Z_Fx_Seet_Item_Reboot2_33: 917320434
+      Atlas_Z_Fx_Seet_Item_Reboot2_4: 1760394420
+      Atlas_Z_Fx_Seet_Item_Reboot2_5: 780660693
+      Atlas_Z_Fx_Seet_Item_Reboot2_6: -1461683414
+      Atlas_Z_Fx_Seet_Item_Reboot2_7: -2009358135
+      Atlas_Z_Fx_Seet_Item_Reboot2_8: 980663421
+      Atlas_Z_Fx_Seet_Item_Reboot2_9: -1899383397
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

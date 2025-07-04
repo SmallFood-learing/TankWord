@@ -1,0 +1,1218 @@
+fileFormatVersion: 2
+guid: dad10450a0f61444f9ab73276dc9ca88
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 905
+        width: 154
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1f1147971ddf4741967f7ba3692daa4
+      internalID: -183765195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_1
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 905
+        width: 154
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8abe972a97a0a7d41947db164b534d3e
+      internalID: 1826025352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_2
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 905
+        width: 154
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bf954e831789cf40b7fa237607e6d16
+      internalID: 1625898297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_3
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 905
+        width: 154
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f60bf5440260ae5489e3ded648463eb5
+      internalID: -1275179721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_4
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 905
+        width: 154
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7aea876d22fd684ba98e93e91f5d395
+      internalID: 1247826497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_5
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 905
+        width: 154
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2920471a5fd618a4a909367743026f48
+      internalID: 1628820673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_6
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 786
+        width: 154
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cf452bdb2ffafd4aa77ef7e9c078b2a
+      internalID: -1286023043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_7
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 786
+        width: 154
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96e1dcbaf6a5c164197e5598d0381f5f
+      internalID: -386659830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_8
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 786
+        width: 154
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 733590a406cb23e4c8600c556eda5486
+      internalID: -1542162527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_9
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 786
+        width: 154
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e69c40750313c264d8d36d6eb7a8bb62
+      internalID: -367425412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_10
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 786
+        width: 154
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8839b9665c98bd4eb78699cf4756f6e
+      internalID: 1135298045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_11
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 786
+        width: 154
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a0c68e8f6684e540b43ee9888f704f8
+      internalID: 731210635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_12
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 667
+        width: 154
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ac7c258347642f4089777f39d01de49
+      internalID: -894759647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_13
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 667
+        width: 154
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a1887b2dde367d49a17a80ade4d37bf
+      internalID: 88099084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_14
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 667
+        width: 154
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 491ed0073d68fa34bb8dcd71195e776a
+      internalID: 1503429505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_15
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 667
+        width: 154
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20353bdb5d37a244e8d6d8bb4ddc465c
+      internalID: 1174008957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_16
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 652
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee927ebc7ec9f524b8c297d2b7c411c4
+      internalID: 1351421637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_17
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 652
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4518f587c09aa4847ba3a62fbfbb8a80
+      internalID: 318853352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_18
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 654
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1eaab49e30efeee4fab71fbef55fd887
+      internalID: -264874566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_19
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 533
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c4fa7c59d01b8b40899fabadc73695d
+      internalID: 174689996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_20
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 533
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82e1b49c04e9c2b4aa38416b35143b0d
+      internalID: 97639497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_21
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 533
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02406c7f212d5e944bb618771761a889
+      internalID: 521821399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_22
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 533
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec7bb238bc886254ca382baca8fc4f93
+      internalID: -619648197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_23
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 654
+        width: 24
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfde6e9c6613623498569cb584ec6391
+      internalID: 945267642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_24
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 654
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3e8314570116114db71df225d0c4f5a
+      internalID: 1009116293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_25
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 399
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98a9be89928b8e44fa7adfc8f618751c
+      internalID: 775035592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_26
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 399
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 075d1e99b933db345aecac004a9a7299
+      internalID: -1153263322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_27
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 399
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73d5fed498cf20e44a7299d99762648f
+      internalID: -37108193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_28
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 399
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4438dcd29889e94409291d108a3afb20
+      internalID: 499159581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_29
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 518
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4545bba27f1c6a347b7287cabae2146b
+      internalID: 1014149643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_30
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 518
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 229f91e1796b62f42b31bed8d55dfd2c
+      internalID: -2047465246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_31
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 518
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6cc6ef7cdee65b4e8da4fb3b2e90a8c
+      internalID: -699743240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_32
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 265
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e7084faad0a8864b919c35681003ef5
+      internalID: -1102139674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_33
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 265
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bcab17bed41bff4cbdaed3c738b70b6
+      internalID: -365495388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_34
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 265
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99f42c0ad9173b94283f94993898adda
+      internalID: -1564914511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_35
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 265
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b9033cf15f1d804d83135ecee89d841
+      internalID: -1392136813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_36
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 384
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 786ad68fd8708d040bc3d3593a815508
+      internalID: -126900939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_37
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 384
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 162cedd7627018743930ccd62c5f7ea1
+      internalID: -300296978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_38
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 384
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9143f3e64193e704abb68b8a6b5ea646
+      internalID: 1618433869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_39
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 131
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2cc4bc96fd29b64fbbb614dd73d31bc
+      internalID: -1495708117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_40
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 131
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21a713497a6a69244875e692d7290a19
+      internalID: -1820229900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_41
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 131
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b404e1c3edf56b446bbe165a3c7876d8
+      internalID: -1060340180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_42
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 131
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e029cce6f57bbc043ad39c4a3800fa57
+      internalID: -1739179523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_43
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 250
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e93800d1c92ed3b479f43e43404ae7b3
+      internalID: -1959105019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_44
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 250
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6de179141fb1e6a46b7eed84845fd7bc
+      internalID: -1272088167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_45
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 250
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62f548ed2d2638c418c0b7463347e32e
+      internalID: 1765868186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_46
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 116
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9ecbfd31206cc94a92f7ec38a7be7fd
+      internalID: 632196856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_47
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 116
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a5f1168598389145a13561c45fbc06f
+      internalID: 2086891061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Aura_White_48
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 116
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a10220d556ab924fb3b373a385297b6
+      internalID: 620534851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Atlas_Z_Fx_Seet_Aura_White_0: -183765195
+      Atlas_Z_Fx_Seet_Aura_White_1: 1826025352
+      Atlas_Z_Fx_Seet_Aura_White_10: 1135298045
+      Atlas_Z_Fx_Seet_Aura_White_11: 731210635
+      Atlas_Z_Fx_Seet_Aura_White_12: -894759647
+      Atlas_Z_Fx_Seet_Aura_White_13: 88099084
+      Atlas_Z_Fx_Seet_Aura_White_14: 1503429505
+      Atlas_Z_Fx_Seet_Aura_White_15: 1174008957
+      Atlas_Z_Fx_Seet_Aura_White_16: 1351421637
+      Atlas_Z_Fx_Seet_Aura_White_17: 318853352
+      Atlas_Z_Fx_Seet_Aura_White_18: -264874566
+      Atlas_Z_Fx_Seet_Aura_White_19: 174689996
+      Atlas_Z_Fx_Seet_Aura_White_2: 1625898297
+      Atlas_Z_Fx_Seet_Aura_White_20: 97639497
+      Atlas_Z_Fx_Seet_Aura_White_21: 521821399
+      Atlas_Z_Fx_Seet_Aura_White_22: -619648197
+      Atlas_Z_Fx_Seet_Aura_White_23: 945267642
+      Atlas_Z_Fx_Seet_Aura_White_24: 1009116293
+      Atlas_Z_Fx_Seet_Aura_White_25: 775035592
+      Atlas_Z_Fx_Seet_Aura_White_26: -1153263322
+      Atlas_Z_Fx_Seet_Aura_White_27: -37108193
+      Atlas_Z_Fx_Seet_Aura_White_28: 499159581
+      Atlas_Z_Fx_Seet_Aura_White_29: 1014149643
+      Atlas_Z_Fx_Seet_Aura_White_3: -1275179721
+      Atlas_Z_Fx_Seet_Aura_White_30: -2047465246
+      Atlas_Z_Fx_Seet_Aura_White_31: -699743240
+      Atlas_Z_Fx_Seet_Aura_White_32: -1102139674
+      Atlas_Z_Fx_Seet_Aura_White_33: -365495388
+      Atlas_Z_Fx_Seet_Aura_White_34: -1564914511
+      Atlas_Z_Fx_Seet_Aura_White_35: -1392136813
+      Atlas_Z_Fx_Seet_Aura_White_36: -126900939
+      Atlas_Z_Fx_Seet_Aura_White_37: -300296978
+      Atlas_Z_Fx_Seet_Aura_White_38: 1618433869
+      Atlas_Z_Fx_Seet_Aura_White_39: -1495708117
+      Atlas_Z_Fx_Seet_Aura_White_4: 1247826497
+      Atlas_Z_Fx_Seet_Aura_White_40: -1820229900
+      Atlas_Z_Fx_Seet_Aura_White_41: -1060340180
+      Atlas_Z_Fx_Seet_Aura_White_42: -1739179523
+      Atlas_Z_Fx_Seet_Aura_White_43: -1959105019
+      Atlas_Z_Fx_Seet_Aura_White_44: -1272088167
+      Atlas_Z_Fx_Seet_Aura_White_45: 1765868186
+      Atlas_Z_Fx_Seet_Aura_White_46: 632196856
+      Atlas_Z_Fx_Seet_Aura_White_47: 2086891061
+      Atlas_Z_Fx_Seet_Aura_White_48: 620534851
+      Atlas_Z_Fx_Seet_Aura_White_5: 1628820673
+      Atlas_Z_Fx_Seet_Aura_White_6: -1286023043
+      Atlas_Z_Fx_Seet_Aura_White_7: -386659830
+      Atlas_Z_Fx_Seet_Aura_White_8: -1542162527
+      Atlas_Z_Fx_Seet_Aura_White_9: -367425412
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

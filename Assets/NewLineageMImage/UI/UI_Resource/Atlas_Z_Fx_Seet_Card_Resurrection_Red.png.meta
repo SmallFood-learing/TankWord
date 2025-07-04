@@ -1,0 +1,844 @@
+fileFormatVersion: 2
+guid: 96e70495c1c422e4b98e1558cc993534
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Card_Resurrection_Red_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 441
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25b7dcb61eb4d9247ab68ebc17938270
+      internalID: -1186637767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Card_Resurrection_Red_1
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 441
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f89589b7408c56e489bc08b6c8665ba0
+      internalID: 389618475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Card_Resurrection_Red_2
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 441
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d97c66d8013d2d144b4a5b359397ac8c
+      internalID: -170397612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Card_Resurrection_Red_3
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 441
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a70c876c0f07ce47bafe3863772508c
+      internalID: -325122783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Card_Resurrection_Red_4
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 441
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b9cf696b212ee943b96da144ed9d7b5
+      internalID: 1026234974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Card_Resurrection_Red_5
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 441
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 509a61d0ad6182f4a8b73529c0354ee8
+      internalID: -1103150883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Card_Resurrection_Red_6
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 370
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73a38b2d447613a44981edae24982953
+      internalID: -481543895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Card_Resurrection_Red_7
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 370
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ec2a3864eb8c074295d8e6511535a6b
+      internalID: -626213198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Card_Resurrection_Red_8
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 370
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7bd95e9c38ab374485325ec958431fc
+      internalID: -409292291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Card_Resurrection_Red_9
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 370
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 746cd3f7cb874104e887bf589f987834
+      internalID: 1546265224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Card_Resurrection_Red_10
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 370
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97b53edadc01672419cdf3931b11af18
+      internalID: 1703219764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Card_Resurrection_Red_11
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 370
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73b3c4f5e57afdd43be85bd3c48a79ff
+      internalID: -1877806602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Card_Resurrection_Red_12
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 299
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbf385f1028fffe42a2e93040a939408
+      internalID: -1571753690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Card_Resurrection_Red_13
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 299
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e49b115242df89498e00fb2451b4999
+      internalID: -1819024603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Card_Resurrection_Red_14
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 299
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12c9e988e2a27bc44aa83b23437c67aa
+      internalID: -366940013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Card_Resurrection_Red_15
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 299
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60daade6cbde9f24b9dd33594587c236
+      internalID: 1300805449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Card_Resurrection_Red_16
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 299
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ed97f97da8783a498a8d3b406dc8d69
+      internalID: 354824049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Card_Resurrection_Red_17
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 299
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 932b61d9e8ba5364d9bf5157088b3d70
+      internalID: -164417078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Card_Resurrection_Red_18
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 228
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 407a3eed400d1f344a48fc4672837c45
+      internalID: -1980074013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Card_Resurrection_Red_19
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 228
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 956ef5243cc456243bbf1e5f65a45e51
+      internalID: -1730712753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Card_Resurrection_Red_20
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 228
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36db9d0376b1be645a8ee989b582c14a
+      internalID: 1337115098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Card_Resurrection_Red_21
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 228
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92b2e14272d80224790f8b6843fd125e
+      internalID: 1301888333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Card_Resurrection_Red_22
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 228
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0712bdbde249bdc43a1393be0a99b793
+      internalID: -498759615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Card_Resurrection_Red_23
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 228
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da74a86945d6ec44a90a819f97f0b52b
+      internalID: 550076670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Card_Resurrection_Red_24
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 157
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02fd21332f9e7694ea1163a098f5cb92
+      internalID: 864603709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Card_Resurrection_Red_25
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 157
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90ab663f0d7dd4c43bd83a54e70541be
+      internalID: -36998700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Card_Resurrection_Red_26
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 157
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47107c505165e474981c9e1715d394e6
+      internalID: -664844299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Card_Resurrection_Red_27
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 157
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea0c530689483e945a1991020dd86106
+      internalID: 100335975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Card_Resurrection_Red_28
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 157
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f0fc984c44b18543b6d9eed43fa7e5f
+      internalID: 660190791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Card_Resurrection_Red_29
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 157
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b678968382d024f4582b6196a10471a4
+      internalID: -2096787044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Card_Resurrection_Red_30
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 86
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a4be68ca4674544fbc765f7f546ee73
+      internalID: -1515852570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atlas_Z_Fx_Seet_Card_Resurrection_Red_31
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 86
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a4b0885b0afd7948929c830e2d1b999
+      internalID: -501853595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Atlas_Z_Fx_Seet_Card_Resurrection_Red_0: -1186637767
+      Atlas_Z_Fx_Seet_Card_Resurrection_Red_1: 389618475
+      Atlas_Z_Fx_Seet_Card_Resurrection_Red_10: 1703219764
+      Atlas_Z_Fx_Seet_Card_Resurrection_Red_11: -1877806602
+      Atlas_Z_Fx_Seet_Card_Resurrection_Red_12: -1571753690
+      Atlas_Z_Fx_Seet_Card_Resurrection_Red_13: -1819024603
+      Atlas_Z_Fx_Seet_Card_Resurrection_Red_14: -366940013
+      Atlas_Z_Fx_Seet_Card_Resurrection_Red_15: 1300805449
+      Atlas_Z_Fx_Seet_Card_Resurrection_Red_16: 354824049
+      Atlas_Z_Fx_Seet_Card_Resurrection_Red_17: -164417078
+      Atlas_Z_Fx_Seet_Card_Resurrection_Red_18: -1980074013
+      Atlas_Z_Fx_Seet_Card_Resurrection_Red_19: -1730712753
+      Atlas_Z_Fx_Seet_Card_Resurrection_Red_2: -170397612
+      Atlas_Z_Fx_Seet_Card_Resurrection_Red_20: 1337115098
+      Atlas_Z_Fx_Seet_Card_Resurrection_Red_21: 1301888333
+      Atlas_Z_Fx_Seet_Card_Resurrection_Red_22: -498759615
+      Atlas_Z_Fx_Seet_Card_Resurrection_Red_23: 550076670
+      Atlas_Z_Fx_Seet_Card_Resurrection_Red_24: 864603709
+      Atlas_Z_Fx_Seet_Card_Resurrection_Red_25: -36998700
+      Atlas_Z_Fx_Seet_Card_Resurrection_Red_26: -664844299
+      Atlas_Z_Fx_Seet_Card_Resurrection_Red_27: 100335975
+      Atlas_Z_Fx_Seet_Card_Resurrection_Red_28: 660190791
+      Atlas_Z_Fx_Seet_Card_Resurrection_Red_29: -2096787044
+      Atlas_Z_Fx_Seet_Card_Resurrection_Red_3: -325122783
+      Atlas_Z_Fx_Seet_Card_Resurrection_Red_30: -1515852570
+      Atlas_Z_Fx_Seet_Card_Resurrection_Red_31: -501853595
+      Atlas_Z_Fx_Seet_Card_Resurrection_Red_4: 1026234974
+      Atlas_Z_Fx_Seet_Card_Resurrection_Red_5: -1103150883
+      Atlas_Z_Fx_Seet_Card_Resurrection_Red_6: -481543895
+      Atlas_Z_Fx_Seet_Card_Resurrection_Red_7: -626213198
+      Atlas_Z_Fx_Seet_Card_Resurrection_Red_8: -409292291
+      Atlas_Z_Fx_Seet_Card_Resurrection_Red_9: 1546265224
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
